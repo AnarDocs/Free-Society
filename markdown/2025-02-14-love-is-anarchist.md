@@ -2,7 +2,10 @@
 layout: post
 title: "Love Is Anarchist"
 subtitle: "How Capitalism Gets In The Way Of Love And Anarchism Frees It"
-date: 2025-02-14
+date: "2025-02-14"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/love-is-anarchist"
+image: "https://substackcdn.com/image/fetch/$s_!o251!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f2730b8-d440-4cb8-a454-fcfa423c40eb_381x400.jpeg"
 ---
 
 ### Many A True Word Spoken In Jest

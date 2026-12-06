@@ -2,7 +2,10 @@
 layout: post
 title: "The Real Conspiracy - Capitalism"
 subtitle: "Rich vs Poor, Takers vs Makers, Exploiters vs Exploited"
-date: 2024-10-18
+date: "2024-10-18"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-real-conspiracy-capitalism"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb822de17-26a3-44e5-8dd3-7ae11139034f_480x360.gif"
 ---
 
 ## An appeal to conspiracy theorists
@@ -399,7 +402,43 @@ Subscribe
 
 The next article in this series is here: 
 
+[
+
+## What Are The Real Costs Of Capitalism?
+
+](https://peacefulrevolutionary.substack.com/p/what-are-the-real-costs)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+October 25, 2024
+
+[![What Are The Real Costs Of Capitalism?](../images/the-real-conspiracy-capitalism/07c91d94-306a-4834-b1f5-91c017daef3b_600x331.jpeg)](https://peacefulrevolutionary.substack.com/p/what-are-the-real-costs)
+
+In my last article on the Conspiracy Of Capitalism I only briefly mentioned why the human costs of Capitalism are so much higher than what you pay for it’s products and services. In this article I focus on a particular example of how serious this issue is and how badly it affects all of us.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/what-are-the-real-costs)
+
 If you haven’t read it already and would like to learn more about the history of Capitalism:
+
+[
+
+## What Is Capitalism?
+
+](https://peacefulrevolutionary.substack.com/p/what-is-capitalism)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+September 20, 2024
+
+[![What Is Capitalism?](../images/the-real-conspiracy-capitalism/0907f396-96cc-4ac0-a83b-797eddafdb2b_925x1162.jpeg)](https://peacefulrevolutionary.substack.com/p/what-is-capitalism)
+
+It seems that several times a week now I get told, ‘That’s not Capitalism’, ‘You don’t know what Capitalism is’, or ‘Capitalism really is this instead.’ I suppose it is my own fault for starting a regular series titled, ‘Reasons To Hate Capitalism’, and just presuming that everyone will know what the term means. Most do, but there are enough people taki…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/what-is-capitalism)
 
 ### Capitalism Series
 

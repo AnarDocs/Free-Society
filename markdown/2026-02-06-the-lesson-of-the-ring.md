@@ -2,7 +2,10 @@
 layout: post
 title: "The Lesson Of The Ring"
 subtitle: "Can You Resist The Power Of The One Ring? Part 2"
-date: 2026-02-06
+date: "2026-02-06"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-lesson-of-the-ring"
+image: "https://substackcdn.com/image/fetch/$s_!rP-k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53c1835c-c203-4365-99c8-f3e9f7a12506_711x400.jpeg"
 ---
 
 ## The Political Philosophy Behind The Quiz

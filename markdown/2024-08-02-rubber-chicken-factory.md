@@ -2,7 +2,10 @@
 layout: post
 title: "Rubber Chicken Factory"
 subtitle: "A Satirical Song About Capitalist Aspiration"
-date: 2024-08-02
+date: "2024-08-02"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/rubber-chicken-factory"
+image: "https://substackcdn.com/image/fetch/$s_!GFp3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a7f6fd9-129e-4fbb-8a14-8c9281e1b1dc_1024x768.jpeg"
 ---
 
 _For a while I’ve been playing with writing the lyrics of this satirical song set in the 80s:_
@@ -75,6 +78,24 @@ My life for the rubber chicken factory
 * * *
 
 Here is some better poetry by someone else -
+
+[
+
+## The Anarchist Jesus
+
+](https://peacefulrevolutionary.substack.com/p/the-anarchist-jesus)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+September 3, 2023
+
+[![The Anarchist Jesus](../images/rubber-chicken-factory/e6ff78e8-96d7-49a9-b76d-af00a11e6013_724x1024.png)](https://peacefulrevolutionary.substack.com/p/the-anarchist-jesus)
+
+“Christianity in its true sense puts an end to the State. It was so understood from its very beginning, and for that Christ was crucified.” (Leo Tolstoy, The Kingdom of God is Within You, 1894) I came across a recording of the poem, The Anarchist Jesus, a couple of years ago. Its author, Heathcote Williams (1941-2017), was a talented poet, playwright, an…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-anarchist-jesus)
 
 Subscribe
 

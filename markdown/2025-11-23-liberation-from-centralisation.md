@@ -2,7 +2,10 @@
 layout: post
 title: "Liberation From Centralisation?"
 subtitle: "Learning About The Liberationists (Satire) - Part 3"
-date: 2025-11-23
+date: "2025-11-23"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/liberation-from-centralisation"
+image: "https://substackcdn.com/image/fetch/$s_!3Jfs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b3e9b0d-262e-40c0-9591-66702f2a3111_600x338.jpeg"
 ---
 
 _[Last time we learnt](https://peacefulrevolutionary.substack.com/p/money-and-markets) of our intrepid right-wing reporter’s discovery of a system of labour vouchers and craft markets, and this time will learn about the processes that make the running of the island possible. Note: those who read the previous article will of course realise this is satire._
@@ -234,6 +237,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/liberation-from-centralisation?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _In my next dispatch, I will reveal further truths about the real powers and dysfunctions behind their supposedly utopian society._
+
+[
+
+## Liberation From Work?
+
+](https://peacefulrevolutionary.substack.com/p/liberation-from-work)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+November 28, 2025
+
+[![Liberation From Work?](../images/liberation-from-centralisation/a03c9da7-ecb4-4994-abca-cb075194e07c_600x400.jpeg)](https://peacefulrevolutionary.substack.com/p/liberation-from-work)
+
+Last time we learnt of our intrepid right-wing reporter’s visit to a coordination hub, and this time we learn about how work is organised on the island. Note: those who read the previous articles will of course realise this is satire.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/liberation-from-work)
 
 1
 

@@ -2,7 +2,10 @@
 layout: post
 title: "Hymn Of The Insurrection"
 subtitle: "Le Guin's Revolutionary Anthem"
-date: 2024-08-21
+date: "2024-08-21"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/hymn-of-the-insurrection"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F94ec2159-f779-4a20-8c16-935c4f82a601_800x450.jpeg"
 ---
 
 In one of the contemporary reviews of Ursula K. Le Guin's utopian novel, The Dispossessed, the book was compared to ‘The Lord Of The Rings’ in how authentically its fictional world was realised on the page, with its own language, places, and back history.1
@@ -35,6 +38,8 @@ I have found one Appalachian folk song that uses a similar metre, ‘Cumberland 
 > Let's take a nap  
 > Thar's goin' to be trouble  
 > In the Cumberland Gap5
+
+[![YouTube video](https://img.youtube.com/vi/V4c4yQXk6Ug/hqdefault.jpg)](https://www.youtube.com/watch?v=V4c4yQXk6Ug)
 
 It seems that if it is ever going to be sung this revolutionary anthem will need a new tune, but — if it ever is — I’ve tried to write some extra verses, following the themes of from ‘The Internationale’ which inspired it:
 
@@ -89,6 +94,8 @@ Subscribe
 \- [Odonian Hymn Of The Insurrection](https://peacefulrevolutionary.substack.com/p/hymn-of-the-insurrection)
 
 \- [Antillia’s Utopia (Anarres On Earth)](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
+
+[![YouTube video](https://img.youtube.com/vi/hq3gvTnkyK0/hqdefault.jpg)](https://www.youtube.com/watch?v=hq3gvTnkyK0)
 
 1
 

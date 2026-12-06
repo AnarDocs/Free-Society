@@ -2,20 +2,47 @@
 layout: post
 title: "Radical Zines"
 subtitle: "For imagining a better world"
-date: 2024-11-14
+date: "2024-11-14"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/radical-zines"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f6da4e5-40ed-43ad-bece-b0bf4ec7870c_563x563.png"
 ---
 
 I’ve created zine (booklet) versions of some of my article series below for anyone who wants to read them on your eBook reader or print them out and share them with others.
 
 ## eBooks / Booklets
 
+### Anarchy Is Love
+
+[Read eBook](https://drive.proton.me/urls/M4T5Y64QZ8#1ghDBvQU6M0W) (20 pages) | Print Booklets [(A4)](https://github.com/AnarDocs/AnarDistro/blob/main/Free-Society/Imposed/Anarchy-Is-Love-A4-Imposed.pdf) | (U.S. [Letter](https://github.com/AnarDocs/AnarDistro/blob/main/Free-Society/Imposed/Anarchy-Is-Love-Letter-Imposed.pdf)) | [Original Articles](https://peacefulrevolutionary.substack.com/p/love-is-anarchist)
+
+This zine started as a joke. In a conversation with a friend I was making light of how a few right-wing commentators claim there is only freedom under capitalism, and I responded saying that idea was as absurd as believing that love can only exist under Anarchism. However, that has got me thinking ever since about where love might fit best within the spectrum of political ideologies.
+
+![](../images/radical-zines/165acba6-cb49-40cd-852d-7a107a189551_282x400.jpeg)
+
+### Choose Your Own Utopia
+
+[Read eBook](https://drive.proton.me/urls/J3NQ84WJY8#DHaJveD1dXKs) (28 pages) | Print Booklets [(A4)](https://github.com/AnarDocs/AnarDistro/blob/main/Free-Society/Imposed/Choose-Your-Own-Utopia-A4-Imposed.pdf) | (U.S. [Letter](https://github.com/AnarDocs/AnarDistro/blob/main/Free-Society/Imposed/Choose-Your-Own-Utopia-Letter-Imposed.pdf)) | [Original Article](https://peacefulrevolutionary.substack.com/p/choose-your-own-utopia)
+
+What would a better world look like to you? What would it feature? What would it be free from? What kind of people would be part of it? It can be fun to imagine an ideal vision of the future, and there are probably as many variations of what that looks like as there are people who might try to envision it. Here you will find a series of passages linked by choices that lead to different ideals. It is an imperfect attempt to gauge the kinds of values people have and where those lead as far as political ideologies and their consequences go. [A Playable Version is available.](https://hnrjx4f6.play.borogove.io/)
+
+![](../images/radical-zines/2e74c584-ce9b-47b9-bf52-bb1185f984d2_282x400.jpeg)
+
 ### Radical Star Wars
 
-[Read eBook](https://drive.google.com/file/d/1vM96viiVyjRA4CeU-gXvoJ4ArHM_cI5n/view?usp=share_link) (40 pages) | Print Booklets - [U.S. Letter](https://drive.google.com/file/d/1aD5yhxpEMymR_PcReQ_WgPw0VSAt7EcT/view?usp=share_link) | [A4](https://drive.google.com/file/d/1PTbfs_rrtRIO4_2VRxLj1Hlg5QCkZp51/view?usp=share_link) | [Original Articles](https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins)
+[Read eBook](https://drive.proton.me/urls/S9RTCKND0M#4B6zxtMzrT5W) (40 pages) | Print Booklets - [U.S. Letter](https://github.com/AnarDocs/AnarDistro/blob/main/Free-Society/Imposed/Radical_Star_Wars-Letter-Imposed.pdf) | [A4](https://github.com/AnarDocs/AnarDistro/blob/main/Free-Society/Imposed/Radical_Star_Wars-A4-Imposed.pdf) | [Original Articles](https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins)
 
 Ever wondered how radical Star Wars really is? This zine dives deep into the revolutionary politics of the original ‘Star Wars’ movies and the ‘Andor’ TV series, exploring how these stories portray resistance against an authoritarian empire, even without space wizards and laser swords.
 
 ![](../images/radical-zines/466fdde0-11a5-4aad-bbb3-6af316c98880_220x366.jpeg)
+
+### Resist The Ring
+
+[Read eBook](https://drive.proton.me/urls/43V8D3FZB4#BnVFV4WCdBoW) (36 pages) | Print Booklets [(A4)](https://github.com/AnarDocs/AnarDistro/blob/main/Free-Society/Imposed/Surviving_Dystopia-A4-Imposed.pdf) | (U.S. [Letter](https://github.com/AnarDocs/AnarDistro/blob/main/Free-Society/Imposed/Tea_Monk-Letter-Imposed.pdf)) | [Original Articles](https://peacefulrevolutionary.substack.com/p/can-you-resist-the-ring)
+
+Can You Resist The Power Of The One Ring? This is a character test, a set of choices that determine what kind of person you might have been when faced with the temptation to wield the one ring of power from J.R.R. Tolkien’s Lord Of The Rings. With each choice you will learn more about what Tolkien was trying to teach the world about the costs of power over others and the dangers of using it. [A Playable Version is available.](https://4wkhggkk.play.borogove.io/)
+
+![](../images/radical-zines/8287c3e8-5eb9-4233-a19e-1f140fa52e3e_282x400.jpeg)
 
 ### Who Will Do The Dirty Jobs After The Revolution?
 

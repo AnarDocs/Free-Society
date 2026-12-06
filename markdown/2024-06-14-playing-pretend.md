@@ -2,7 +2,10 @@
 layout: post
 title: "Playing Pretend"
 subtitle: "Reimagining Our World And A Better One"
-date: 2024-06-14
+date: "2024-06-14"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/playing-pretend"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e75e75c-ed37-4366-a687-1ee7684ee57b_1572x1086.png"
 ---
 
 ## Let’s play pretend
@@ -97,4 +100,40 @@ Subscribe
 
  _Some of these concepts are also covered in the article A Better World Is Possible:_
 
+[
+
+## A Better World Is Possible
+
+](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+November 29, 2024
+
+[![A Better World Is Possible](../images/playing-pretend/a1ad5a95-2671-4eb5-ab9f-f24b2e342e8b_603x490.jpeg)](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)
+
+Every country thinks it’s better at something, the Olympics and other international contests show countries trying to prove they are stronger, faster or more talented. Some countries are known for what they seem best at: Canada at Ice Hockey, Japan at Electronics, and Denmark at Furniture Design if Ikea is to be believed. Even if some of these are not a…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)
+
  _Other concepts are also covered in the article Countries and Borders:_
+
+[
+
+## Countries And Borders
+
+](https://peacefulrevolutionary.substack.com/p/countries-and-borders)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+August 9, 2024
+
+[![Countries And Borders](../images/playing-pretend/bc1304b1-0f08-4f2c-922f-43be08e87b5c_1024x570.png)](https://peacefulrevolutionary.substack.com/p/countries-and-borders)
+
+There are no countries.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/countries-and-borders)

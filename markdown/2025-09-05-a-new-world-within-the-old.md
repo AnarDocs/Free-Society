@@ -2,7 +2,10 @@
 layout: post
 title: "A New World Within The Old"
 subtitle: "Building a better world within this one"
-date: 2025-09-05
+date: "2025-09-05"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/a-new-world-within-the-old"
+image: "https://substackcdn.com/image/fetch/$s_!s3Xe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F130a74ac-72a1-46da-9bee-8215890fedf6_600x400.jpeg"
 ---
 
 ## The Problem

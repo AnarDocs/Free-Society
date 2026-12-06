@@ -2,7 +2,10 @@
 layout: post
 title: "The Origins Of Nemik's Manifesto"
 subtitle: "Andor The Anarchist - Part 4 - Nemik's Manifesto Origins"
-date: 2024-05-24
+date: "2024-05-24"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-origins-of-nemiks-manifesto"
+image: "https://substackcdn.com/image/fetch/$s_!Ud1v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d2ec2b5-94df-4d94-966f-74e1d6f86709_1600x1138.jpeg"
 ---
 
 _You may wish to read[the first article](https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins) , [the second article](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration) and [the third article](https://peacefulrevolutionary.substack.com/p/nemiks-anarchist-manifesto) in this series if you have not already._
@@ -69,6 +72,24 @@ Overall though, in their opposition to all forms of oppression, their faith in t
 Yet, for all the Anarchist concepts and phrases Nemik uses, he never explicitly says he is an Anarchist, and unlike Andor no-one else calls him that either, but there is another character in the Rogue One movie and Andor show who is an Anarchist and is inspired by another historical figure, and I will cover him in the next article.
 
  _Read[the next article in this series](https://peacefulrevolutionary.substack.com/p/saw-gerrera)._
+
+[
+
+## Saw Gerrera
+
+](https://peacefulrevolutionary.substack.com/p/saw-gerrera)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+May 31, 2024
+
+[![Saw Gerrera](../images/the-origins-of-nemiks-manifesto/34ccb771-986c-405b-85c7-fc35f36106f7_790x494.png)](https://peacefulrevolutionary.substack.com/p/saw-gerrera)
+
+You may wish to read the first, second, third and fourth article in this series if you have not already.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/saw-gerrera)
 
 [Share](https://peacefulrevolutionary.substack.com/p/the-origins-of-nemiks-manifesto?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 

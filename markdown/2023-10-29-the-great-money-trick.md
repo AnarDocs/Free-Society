@@ -2,7 +2,10 @@
 layout: post
 title: "The Great Money Trick"
 subtitle: "From Robert Tressell's 'The Ragged Trousered Philanthropists'"
-date: 2023-10-29
+date: "2023-10-29"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-great-money-trick"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/a99437c3-6deb-44d6-b577-b22925d9d7d9_936x800.jpeg"
 ---
 
 ‘Come on 'ere,’ cried Philpot, putting his hand on Owen's shoulder. ' **Prove that money is the cause of poverty.** '
@@ -91,9 +94,29 @@ The unemployed looked blankly at each other, but the crowd only laughed; and the
 
 ‘Well, this takes the bloody biskit5, don't it?’ said Harlow.
 
+[![YouTube video](https://img.youtube.com/vi/DOFiVC9yxpE/hqdefault.jpg)](https://www.youtube.com/watch?v=DOFiVC9yxpE)
+
 Subscribe
 
  _Something else which touches upon this theme is Kropotkin’s ‘Our Riches’:_
+
+[
+
+## Our Riches
+
+](https://peacefulrevolutionary.substack.com/p/our-riches)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+September 4, 2024
+
+[![Our Riches](../images/the-great-money-trick/08853ee8-76d9-434f-a0c4-7a2983ae807b_2000x1008.jpeg)](https://peacefulrevolutionary.substack.com/p/our-riches)
+
+There is perhaps no book more influential in the history of Anarchism than Kropotkin’s 1892 ‘The Conquest Of Bread’. It inspired revolutionaries and revolutions across the world and continues to do so. Although some find its language and references a little dated, if we were to attempt to modernise the language I fear it would lose too much of its beaut…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/our-riches)
 
 1
 

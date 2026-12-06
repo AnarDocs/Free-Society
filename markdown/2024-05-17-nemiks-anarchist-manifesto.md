@@ -2,7 +2,10 @@
 layout: post
 title: "Nemik's Anarchist Manifesto"
 subtitle: "Andor The Anarchist - Part 3 - Nemik's Anarchism"
-date: 2024-05-17
+date: "2024-05-17"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/nemiks-anarchist-manifesto"
+image: "https://substackcdn.com/image/fetch/$s_!cZ70!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad756169-8cf0-44d7-b408-d88da01c6ce7_1284x856.png"
 ---
 
 _You may wish to read[the first article](https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins) & [the second article](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration) in this series if you have not already._
@@ -52,6 +55,8 @@ We briefly see the text written upon the datapad too, written in Aurebesh, the 3
 ![](../images/nemiks-anarchist-manifesto/1d1ec296-8d66-4ab7-a81f-b0ff588d9ca0_1327x667.jpeg)
 
 We hear Nemik’s words in his voice, reciting the opening of his Manifesto. While we see images of Andor’s friend Bix Caleen in a cell between interrogations, Luthen Rael by himself in the offset of a storm.
+
+[![YouTube video](https://img.youtube.com/vi/-asb8zTiuZ4/hqdefault.jpg)](https://www.youtube.com/watch?v=-asb8zTiuZ4)
 
 > ‘There will be times when the struggle seems impossible. I know this already. Alone, unsure, dwarfed by the scale of the enemy. 
 > 
@@ -116,6 +121,24 @@ Some have speculated that Cassian continued to carry the Manifesto on him up unt
 Whether it is the Manifesto or not in this picture, its words played a pivotal part in setting Cassian on his journey, and the sentiments it shares, echoing the words of similar idealists and revolutionaries, will continue to resonate as long as there is injustice and the desire for freedom.
 
  _Read[the next article in this series](https://peacefulrevolutionary.substack.com/p/the-origins-of-nemiks-manifesto)._
+
+[
+
+## The Origins Of Nemik's Manifesto
+
+](https://peacefulrevolutionary.substack.com/p/the-origins-of-nemiks-manifesto)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+May 24, 2024
+
+[![The Origins Of Nemik's Manifesto](../images/nemiks-anarchist-manifesto/7d2ec2b5-94df-4d94-966f-74e1d6f86709_1600x1138.jpeg)](https://peacefulrevolutionary.substack.com/p/the-origins-of-nemiks-manifesto)
+
+You may wish to read the first article , the second article and the third article in this series if you have not already.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-origins-of-nemiks-manifesto)
 
 Subscribe
 

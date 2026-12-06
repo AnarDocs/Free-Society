@@ -2,7 +2,10 @@
 layout: post
 title: "Reasons To Hate Capitalism"
 subtitle: "Five-And-A-Half Reasons To Hate Capitalism"
-date: 2025-05-02
+date: "2025-05-02"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/reasons-to-hate-capitalism"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc91c5a5e-49a0-4deb-8930-638ce9d4082f_434x400.jpeg"
 ---
 
 _In[my last article](https://peacefulrevolutionary.substack.com/p/why-hate-capitalism) I looked at the way we use the word hate towards things and systems, including capitalism, and how I defined that word. This article is about the problems which I believe are directly attributable to capitalism._
@@ -155,6 +158,24 @@ Perhaps you’re already an anti-Capitalist, but take exception to my use of the
 Subscribe
 
 [Share](https://peacefulrevolutionary.substack.com/p/reasons-to-hate-capitalism?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+[
+
+## A Better World Is Possible
+
+](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+November 29, 2024
+
+[![A Better World Is Possible](../images/reasons-to-hate-capitalism/a1ad5a95-2671-4eb5-ab9f-f24b2e342e8b_603x490.jpeg)](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)
+
+Every country thinks it’s better at something, the Olympics and other international contests show countries trying to prove they are stronger, faster or more talented. Some countries are known for what they seem best at: Canada at Ice Hockey, Japan at Electronics, and Denmark at Furniture Design if Ikea is to be believed. Even if some of these are not a…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)
 
 ### Capitalism Series
 

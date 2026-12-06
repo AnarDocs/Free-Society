@@ -2,7 +2,10 @@
 layout: post
 title: "The Metaphorical Pie"
 subtitle: "Which Slice Belongs To Us?"
-date: 2023-04-24
+date: "2023-04-24"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-metaphorical-pie"
+image: "https://substackcdn.com/image/fetch/$s_!-AZQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfb5ce29-99d7-4ccc-8380-5f4b3c81d2c8_1024x1024.jpeg"
 ---
 
 ## The Pie Cutting Lesson
@@ -32,6 +35,8 @@ What if people started pointing out how much pie you had compared to most other 
 We know what happens when some people have substantially more than others. A few may hide themselves and their hoard away and pretend the rest of the world doesn't exist, and a few share some of their pie (albeit often in return for fame or other favours). But many hold up their pie as an example of what anyone can achieve if they just work hard enough (or get enough people to work hard for them).
 
 They say, “keep dreaming of my large slice of pie”, “a piece like this could one day be yours too”, “those who would want to force me to share my pie might one day come for yours too.” And if you complain they'll remind you “that life isn't fair, and the allocation of pie isn't a perfect process, but it is better than forcing everyone to have an equal amount, which might lead to you missing out if you win the pie lottery.” 
+
+[![YouTube video](https://img.youtube.com/vi/EH6n71-zctE/hqdefault.jpg)](https://www.youtube.com/watch?v=EH6n71-zctE)
 
 Others are determined for you not to focus on their pie at all, and to only think about your own small slice. “It is a bigger piece than your father had”, “pie envy is evil, you should appreciate your own pie more”, “others elsewhere have smaller slices”, “those poor people over there don't even deserve the little slice they have”, “watch out for those with crumbs because they might try and steal your slice!”
 
@@ -76,6 +81,8 @@ Some economists call this ‘The Fixed Pie Fallacy’ when it relates to currenc
 A couple challenges to this argument are that: 1) Even if the overall pie grows, the benefits of this primarily go to those already wealthy. 2) The wealthy may become so or extend their wealth through creating artificial scarcity to raise prices by restricting the availability of the pie. 3) This leads to inefficiency in the distribution of pie, which would lead to more wastage, even if it means some going without pie altogether.
 
 The problem is that the creation of pie, unlike fiat currency, is dependent on the earth’s limited resources. Some natural processes may be replenished if grown and replaced carefully, but may be endangered by pesticides, pollution, and clearing naturally diverse forests (to replace them with single crops which destroy eco-systems). But if we are careful stewards of the earth and share the pie fairly, then there is enough for all!
+
+[![YouTube video](https://img.youtube.com/vi/PcpMJvS8eig/hqdefault.jpg)](https://www.youtube.com/watch?v=PcpMJvS8eig)
 
 Long-haired preachers come out every night  
 To tell you what's wrong and what's right  
@@ -140,3 +147,21 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/the-metaphorical-pie?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 Another analogy about how the world works (and how we got into this mess):
+
+[
+
+## The Key Keeper
+
+](https://peacefulrevolutionary.substack.com/p/the-key-keeper)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+September 17, 2023
+
+[![The Key Keeper](../images/the-metaphorical-pie/36c388b7-bb46-41a5-9c33-535ce8957810_698x913.jpeg)](https://peacefulrevolutionary.substack.com/p/the-key-keeper)
+
+The golden question of Anarchism is - “what gives someone the right to have power over someone else?”
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-key-keeper)

@@ -2,7 +2,10 @@
 layout: post
 title: "Liberation From Love?"
 subtitle: "Learning About The Liberationists (Satire) - Part 9"
-date: 2026-01-16
+date: "2026-01-16"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/liberation-from-love"
+image: "https://substackcdn.com/image/fetch/$s_!Z-4W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66ef3c93-ef91-4baf-95cc-b5f5ab806cd3_455x376.jpeg"
 ---
 
 _[Last time we learnt](https://open.substack.com/pub/peacefulrevolutionary/p/liberation-from-nature) of our intrepid right-wing reporter’s visit to an agricultural community, and this time we learn about relationships and cultural life on the island. Note: those who read the previous articles will of course realise this is satire._
@@ -239,4 +242,40 @@ Subscribe
 
  _You can read the next part of the story here:_
 
+[
+
+## Why Liberation?
+
+](https://peacefulrevolutionary.substack.com/p/why-liberation)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+Jan 23
+
+[![Why Liberation?](../images/liberation-from-love/59570bfd-eb6e-42c2-b8cd-25ec1a67469f_600x356.jpeg)](https://peacefulrevolutionary.substack.com/p/why-liberation)
+
+Why Liberation
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/why-liberation)
+
  _This may also be of interest:_
+
+[
+
+## Love Is Anarchist
+
+](https://peacefulrevolutionary.substack.com/p/love-is-anarchist)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+February 14, 2025
+
+[![Love Is Anarchist](../images/liberation-from-love/9f2730b8-d440-4cb8-a454-fcfa423c40eb_381x400.jpeg)](https://peacefulrevolutionary.substack.com/p/love-is-anarchist)
+
+Many A True Word Spoken In Jest
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/love-is-anarchist)

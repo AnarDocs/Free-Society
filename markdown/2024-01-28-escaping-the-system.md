@@ -2,7 +2,10 @@
 layout: post
 title: "Escaping The System"
 subtitle: "First we need to know that it's there"
-date: 2024-01-28
+date: "2024-01-28"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/escaping-the-system"
+image: "https://substackcdn.com/image/fetch/$s_!ZXvd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc44c0a6a-27ad-4e04-958c-e56109446a88_512x512.jpeg"
 ---
 
 ## Living In A Box
@@ -50,3 +53,21 @@ Are you satisfied with the box you are stuck in, within the walls you've been gi
 Subscribe
 
 [Share](https://peacefulrevolutionary.substack.com/p/escaping-the-system?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+[
+
+## A Better World Is Possible
+
+](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+November 29, 2024
+
+[![A Better World Is Possible](../images/escaping-the-system/a1ad5a95-2671-4eb5-ab9f-f24b2e342e8b_603x490.jpeg)](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)
+
+Every country thinks it’s better at something, the Olympics and other international contests show countries trying to prove they are stronger, faster or more talented. Some countries are known for what they seem best at: Canada at Ice Hockey, Japan at Electronics, and Denmark at Furniture Design if Ikea is to be believed. Even if some of these are not a…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible)

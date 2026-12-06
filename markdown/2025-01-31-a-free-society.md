@@ -1,8 +1,11 @@
 ---
 layout: post
 title: "A Free Society"
-subtitle: "What Essential Freedoms Does It Take To Have A Free Society?"
-date: 2025-01-31
+subtitle: "What Essential Freedoms Does It Take To Have One?"
+date: "2025-01-31"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/a-free-society"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/2cde128f-93d3-4643-badb-f6a4352b341c_800x225.jpeg"
 ---
 
 ## Dystopia vs Utopia
@@ -191,5 +194,23 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/a-free-society?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _The remaining nine freedoms - from freedom of thought to freedom of association - will be explored in detail in the next article, along with common arguments against their implementation and practical examples of how these freedoms have been and can be achieved. As we'll see, many objections to these freedoms stem from experiences within our current hierarchical systems rather than reflecting inherent human nature or insurmountable practical barriers._
+
+[
+
+## Achieving Liberation
+
+](https://peacefulrevolutionary.substack.com/p/achieving-liberation)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+February 5, 2025
+
+[![Achieving Liberation](../images/a-free-society/ae97778d-355a-4f3a-aeef-8b4cd4ca83bd_928x1280.jpeg)](https://peacefulrevolutionary.substack.com/p/achieving-liberation)
+
+The Building Blocks of Liberation
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/achieving-liberation)
 
 ![](../images/a-free-society/6800829c-91e8-420c-b4db-e72aa22cfa99_800x225.jpeg)

@@ -2,7 +2,10 @@
 layout: post
 title: "How The World Became This Way"
 subtitle: "The Origin Of Land Lords And Hierarchy"
-date: 2024-11-15
+date: "2024-11-15"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/how-the-world-became-this-way"
+image: "https://substackcdn.com/image/fetch/$s_!3E8f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e5bb59d-7b19-4bca-bed5-6c1317d94210_864x487.jpeg"
 ---
 
 _There was a time when people were taught that our ancestors lived ‘Solitary, poor, nasty, brutish, and short’ lives. The man who came up with this idea, Hobbes, didn’t have any evidence for this, he just believed people were inherently evil because this was what his Calvinist religion taught him. Even when religion gave way to science early Darwinists such as Huxley still accepted this dog-eat-dog idea of ‘nature, red in tooth and claw’.1 However, others such as biologist and revolutionary, Kropotkin, believed nature was co-operative and that people could be too. Over time as biologists and anthropologists studied the past more closely they found this idea to be true, but it has been hard for society to shake the idea of a ruthless past and a selfish human nature._
@@ -71,11 +74,43 @@ Subscribe
 
 So why do most people believe a completely different story now?
 
+[
+
+## The Capitalist Empire Strikes Back
+
+](https://peacefulrevolutionary.substack.com/p/the-capitalist-empire-strikes-back-284)
+
+November 22, 2024
+
+[![The Capitalist Empire Strikes Back](../images/how-the-world-became-this-way/81572078-f596-4250-8324-b326058f3a41_614x432.png)](https://peacefulrevolutionary.substack.com/p/the-capitalist-empire-strikes-back-284)
+
+This is the story of the greatest con job in history, a well–documented conspiracy still affects all of our lives negatively today, so buckle up because your in for quite an intellectual ride.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-capitalist-empire-strikes-back-284)
+
 ### Entitlement Series
 
 If you liked this consider reading more of the [The Universal Entitlement Series](https://peacefulrevolutionary.substack.com/about#§entitlement-series)
 
 & Here is another story linking property and hierarchy you might find interesting:
+
+[
+
+## The Key Keeper
+
+](https://peacefulrevolutionary.substack.com/p/the-key-keeper)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+September 17, 2023
+
+[![The Key Keeper](../images/how-the-world-became-this-way/36c388b7-bb46-41a5-9c33-535ce8957810_698x913.jpeg)](https://peacefulrevolutionary.substack.com/p/the-key-keeper)
+
+Who Has The Right To Rule?
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-key-keeper)
 
 1
 

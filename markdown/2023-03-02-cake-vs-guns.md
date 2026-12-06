@@ -2,7 +2,10 @@
 layout: post
 title: "Cake Vs Guns"
 subtitle: "When The World Ends Which Will You Choose?"
-date: 2023-03-02
+date: "2023-03-02"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/cake-vs-guns"
+image: "https://substackcdn.com/image/fetch/$s_!dZJJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c584b8-a815-4c4d-8038-3835e9f286fb_1000x644.jpeg"
 ---
 
 It seems like every film and television show at the moment has either superheros (including the TV script I just wrote which tries to subvert the genre) or people trying to survive some apocalypse, often one full of zombies. The video games I've been playing recently are both set after some societal collapse or worldwide catastrophe. In one I spend my time taking care of irradiated refuges in little communes I try to help them build, in another I play a cat winding gracefully through the wreckage of the ruined world, stopping to lick my paws and purr in between avoiding killer robots!1 Likewise the TV show I've been watching, The Last Of Us, which is based on a game of the same name, is about an America infected by a fungus, and a man protecting a young woman who may be the cure.2

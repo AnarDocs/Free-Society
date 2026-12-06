@@ -2,7 +2,10 @@
 layout: post
 title: "V Speaks To Madam Justice On Anarchy"
 subtitle: "Missing From The Movie (From The Graphic Novel)"
-date: 2024-02-12
+date: "2024-02-12"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/v-speaks-to-madam-justice-on-anarchy"
+image: "https://substackcdn.com/image/fetch/$s_!54Ox!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Febf4e314-998d-4aaf-9f6e-d9f410372666_1024x997.jpeg"
 ---
 
 _Although I believe the film adaptation of V For Vendetta was sincere, it lacked some of the explicit references to V’s political philosophy, including his conversation with Madam Justice, who sits atop the Old Bailey criminal court._
@@ -73,8 +76,28 @@ Here is a ﬁnal gift. I leave it at your feet.
 
 The ﬂames of freedom. How lovely. How just. Ahh, my precious Anarchy… “O beauty, ’til now I never knew thee.”
 
+[![YouTube video](https://img.youtube.com/vi/cfBh-5bNeb8/hqdefault.jpg)](https://www.youtube.com/watch?v=cfBh-5bNeb8)
+
  _V For Vendetta, Alan Moore, p. 39–41, 1982._
 
 Subscribe
 
 [Share](https://peacefulrevolutionary.substack.com/p/v-speaks-to-madam-justice-on-anarchy?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+[
+
+## V For Poetry
+
+](https://peacefulrevolutionary.substack.com/p/v-for-poetry)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+April 3, 2023
+
+[![V For Poetry](https://substackcdn.com/image/youtube/w_728,c_limit/fAHQwL2ODuU)](https://peacefulrevolutionary.substack.com/p/v-for-poetry)
+
+A few weeks ago I wrote a triptych of poems from the points of view of three characters from V for Vendetta who spent time in a jail cell, and about how they learnt something there and passed that message on to us.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/v-for-poetry)

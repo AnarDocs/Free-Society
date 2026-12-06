@@ -2,7 +2,10 @@
 layout: post
 title: "Liberation From Nature?"
 subtitle: "Learning About The Liberationists (Satire) - Part 8"
-date: 2026-01-09
+date: "2026-01-09"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/liberation-from-nature"
+image: "https://substackcdn.com/image/fetch/$s_!z8aI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56596d1d-9b1a-4477-a1d2-cd71335ba122_600x338.jpeg"
 ---
 
 _[Last time we learnt](https://peacefulrevolutionary.substack.com/p/liberation-from-justice) of our intrepid right-wing reporter’s visit to justice and defence facilities, and this time we learn about how the island manages environmental sustainability and agriculture. Note: those who read the previous articles will of course realise this is satire._
@@ -214,3 +217,21 @@ Subscribe
  _See<https://anarwiki.org/wiki/Anarchist_Solutions_To_Climate_Change> for further info._
 
  _You can read the next part of the story here:_
+
+[
+
+## Liberation From Love?
+
+](https://peacefulrevolutionary.substack.com/p/liberation-from-love)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+Jan 16
+
+[![Liberation From Love?](../images/liberation-from-nature/66ef3c93-ef91-4baf-95cc-b5f5ab806cd3_455x376.jpeg)](https://peacefulrevolutionary.substack.com/p/liberation-from-love)
+
+Last time we learnt of our intrepid right-wing reporter’s visit to an agricultural community, and this time we learn about relationships and cultural life on the island. Note: those who read the previous articles will of course realise this is satire.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/liberation-from-love)

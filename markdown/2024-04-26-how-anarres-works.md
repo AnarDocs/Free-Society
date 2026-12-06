@@ -2,7 +2,10 @@
 layout: post
 title: "How Anarres Works"
 subtitle: "A Guide To Working On Ursula K. Le Guin's Anarchist 'Dispossessed' Planet"
-date: 2024-04-26
+date: "2024-04-26"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/how-anarres-works"
+image: "https://substackcdn.com/image/fetch/$s_!2Fpx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcada8539-2c3d-4e6f-8a81-96783edbfae6_1600x1132.png"
 ---
 
 Thank you for your interest in coming to Anarres. Along with other instructions you would have received on Odo's teachings, the Pravic language, our history, and geography, this guide is here to help you adjust to the way we Odonians work (including you if you decide to stay with us).
@@ -178,6 +181,24 @@ Subscribe
 \- [Antillia’s Utopia (Anarres On Earth)](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
 
 If you liked this article you might also like - 
+
+[
+
+## Antillia's Utopia
+
+](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+April 15, 2024
+
+[![Antillia's Utopia](../images/how-anarres-works/0758c346-43c8-4f2b-8b36-6b3619ea394a_486x486.jpeg)](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
+
+Ursula K. Le Guin's novel, The Dispossessed, imagines a possible Anarchist Utopia on the alien moon of Anarres. Following the story of Shevek, a scientist who has discovered a new method of interstellar communication. He brings technology and trouble with him on his visit to the capitalist planet of Urras, the place where his Anarchist philosophy (as ta…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
 
 1
 

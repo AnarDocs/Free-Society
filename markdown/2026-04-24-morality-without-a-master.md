@@ -2,7 +2,10 @@
 layout: post
 title: "Morality Without A Master"
 subtitle: "Vertical vs Horizontal Morality"
-date: 2026-04-24
+date: "2026-04-24"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/morality-without-a-master"
+image: "https://substackcdn.com/image/fetch/$s_!Gj56!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffebb0784-56ef-4e67-9b76-8f03bcef49c9_600x600.jpeg"
 ---
 
 Here is a religious accusation you may have heard: ‘Without God, there is no morality’. Close behind it comes its secular twin: ‘Without the state, everything would be chaos’. The two claims are usually made by different people, but they share the same assumption that ordinary human beings, left to relate to one another without an authority standing over them, will inevitably descend into chaos or cruelty.
@@ -26,6 +29,8 @@ Philosophy has wrestled with this tension between hierarchal and horizontal ethi
 None of these is an obscure philosophical position. Most people already reason horizontally most of the time. When you tell a child it is wrong to hit their sibling, you don’t appeal to a law, you say ‘because it hurts them.’ When someone does you a genuine wrong, the apology you want is from them, not from a judge. When you help a neighbour without being asked, you aren’t consulting a rulebook first.
 
 Horizontal morality is not an abstract theory. It is how people who care about one another actually behave. What the rest of this piece tries to show is that wherever the vertical systems (religious and secular alike) have produced moral clarity, they have done so by accidentally employing horizontal logic. And wherever they have produced horrors, they have done so by ignoring or overriding it.
+
+[![YouTube video](https://img.youtube.com/vi/tqYpxWOgLR8/hqdefault.jpg)](https://www.youtube.com/watch?v=tqYpxWOgLR8)
 
 ## Vertical Religious Morality
 
@@ -121,3 +126,21 @@ Morality does not need a master. It needs a community.
 Subscribe
 
 [Share](https://peacefulrevolutionary.substack.com/p/morality-without-a-master?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+[
+
+## Morality & Community
+
+](https://peacefulrevolutionary.substack.com/p/morality-and-community)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+July 25, 2025
+
+[![Morality & Community](../images/morality-without-a-master/f4f7efc3-e69e-49f7-937c-fce314e38c09_325x400.jpeg)](https://peacefulrevolutionary.substack.com/p/morality-and-community)
+
+Why do people make a moral decision to help others in emergencies?
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/morality-and-community)

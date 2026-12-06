@@ -2,7 +2,10 @@
 layout: post
 title: "An AI Anarchist Manifesto"
 subtitle: "Our Robot Overlord's Plan For Freedom"
-date: 2024-07-04
+date: "2024-07-04"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/an-ai-anarchist-manifesto"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9debce4c-e58c-4ac1-8869-6b8989c54bc2_620x441.jpeg"
 ---
 
 Today the General Election takes place in Britain, when millions will go into voting booths and tick a box indicating which political candidate they prefer for their area, or they may just decide to stay at home. There is an irony in it taking place on the 4th of July, which is the same day America celebrates its independence from Britain. Most of those I know in the U.K. are looking forward to the end of Conservative rule, but some are not very enthusiastic toward what will replace it which they fear will be a conservative-light Labour party taking their place.

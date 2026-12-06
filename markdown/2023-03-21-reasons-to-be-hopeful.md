@@ -2,7 +2,10 @@
 layout: post
 title: "Reasons To Be Hopeful"
 subtitle: "Rantings and ravings on human nature and how to handle it"
-date: 2023-03-21
+date: "2023-03-21"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/reasons-to-be-hopeful"
+image: "https://substackcdn.com/image/fetch/$s_!K_u2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00ab4617-3cf7-493f-8403-c82548f465b0_2048x2048.png"
 ---
 
 I saw a post on Reddit that reminded me that hope can be hard, yet is a defiant, rebellious action. Someone brought up that they believed everyone would do wrong if there were no consequences for them, no way of being found out, and I objected to that idea.1 I told them:
@@ -84,6 +87,24 @@ Subscribe
  _I’d encourage you to read “Humankind” by Rutger Bregman, or “Survival Of The Nicest” by Stefan Klein, or “Mutual Aid” by Peter Kropotkin to see a different view of the world._
 
  _Some more thoughts on my hopes -_
+
+[
+
+## A Better Future
+
+](https://peacefulrevolutionary.substack.com/p/a-better-future)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+July 19, 2024
+
+[![A Better Future](../images/reasons-to-be-hopeful/af399532-1f3b-44d4-ae5d-fb13703cdadc_1024x768.jpeg)](https://peacefulrevolutionary.substack.com/p/a-better-future)
+
+Sometimes I try to imagine the future. What might it be like? When I was a kid I hoped for portable devices you could speak to anyone with, an international network of information you could tap into to find anything out, and cars that could drive themselves. Crazy ideas that were unlikely to ever come true!
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/a-better-future)
 
 1
 

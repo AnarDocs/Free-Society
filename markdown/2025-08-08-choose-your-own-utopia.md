@@ -2,7 +2,10 @@
 layout: post
 title: "Choose Your Own Utopia"
 subtitle: "What Does A Perfect World Look Like Under Different Ideologies?"
-date: 2025-08-08
+date: "2025-08-08"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/choose-your-own-utopia"
+image: "https://substackcdn.com/image/fetch/$s_!1Iw2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafc8d817-a69c-4209-a1d4-92d7bb36c445_600x400.jpeg"
 ---
 
 ## Choosing A Better Future

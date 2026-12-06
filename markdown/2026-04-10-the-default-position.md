@@ -2,7 +2,10 @@
 layout: post
 title: "The Default Position"
 subtitle: "Why Hierarchy Must Justify Itself & Can't"
-date: 2026-04-10
+date: "2026-04-10"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-default-position"
+image: "https://substackcdn.com/image/fetch/$s_!vNW6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d6a43a5-a263-492d-a3b5-206a45488ad4_600x365.jpeg"
 ---
 
 ### The Question That Changes Everything
@@ -146,3 +149,21 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/the-default-position?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _If you liked this article you might also like this one:_
+
+[
+
+## Are You Really In Favour Of Hierarchy? Probably Not!
+
+](https://peacefulrevolutionary.substack.com/p/are-you-a-hierarchist)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+October 17, 2025
+
+[![Are You Really In Favour Of Hierarchy? Probably Not!](../images/the-default-position/f53bcf0e-9ee3-4a4b-a0c0-b110ca3250a4_600x400.jpeg)](https://peacefulrevolutionary.substack.com/p/are-you-a-hierarchist)
+
+Do you actually believe some people should have power over others?
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/are-you-a-hierarchist)

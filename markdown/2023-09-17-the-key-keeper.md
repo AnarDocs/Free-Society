@@ -2,7 +2,10 @@
 layout: post
 title: "The Key Keeper"
 subtitle: "What Gives Them The Right To Rule Over Us?"
-date: 2023-09-17
+date: "2023-09-17"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-key-keeper"
+image: "https://substackcdn.com/image/fetch/$s_!CM37!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36c388b7-bb46-41a5-9c33-535ce8957810_698x913.jpeg"
 ---
 
 ## Who Has The Right To Rule?
@@ -89,3 +92,21 @@ Subscribe
 If you liked this consider reading more of the **[Hierarchy Series](https://peacefulrevolutionary.substack.com/about#§hierarchy-series)**
 
  _Also see the previous article which prompted this one -_
+
+[
+
+## Five Questions Of Power
+
+](https://peacefulrevolutionary.substack.com/p/five-questions-of-power)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+September 10, 2023
+
+[![Five Questions Of Power](../images/the-key-keeper/98b1013a-7cb5-4875-bf04-387ad57c0f99_1200x597.jpeg)](https://peacefulrevolutionary.substack.com/p/five-questions-of-power)
+
+When I was younger and imagined that party politics might be a way to help change the world for the better, I admired Tony Benn (a British Labour party Member of Parliament) in a way I did few other politicians. He was a hereditary Lord who fought for the right to renounce his title, he made moral stands - such as against the Iraq war - when it wasn't p…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/five-questions-of-power)

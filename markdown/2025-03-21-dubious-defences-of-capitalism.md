@@ -2,7 +2,10 @@
 layout: post
 title: "Dubious Defences of Capitalism"
 subtitle: "Distinguishing Real & Imaginary Capitalism – Part 2"
-date: 2025-03-21
+date: "2025-03-21"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/dubious-defences-of-capitalism"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59c83f82-0949-4a8e-98d8-d8c54ba3b384_560x396.jpeg"
 ---
 
 _In[the last article](https://peacefulrevolutionary.substack.com/p/redefining-capitalism) we looked at the first ideological defenders of Capitalism and how they began the process of rebranding it, in this article we’ll look at how their successors took their propaganda even further._

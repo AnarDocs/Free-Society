@@ -2,7 +2,10 @@
 layout: post
 title: "Achieving Liberation"
 subtitle: "The Building Blocks Of A Free Society"
-date: 2025-02-05
+date: "2025-02-05"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/achieving-liberation"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae97778d-355a-4f3a-aeef-8b4cd4ca83bd_928x1280.jpeg"
 ---
 
 # The Building Blocks of Liberation

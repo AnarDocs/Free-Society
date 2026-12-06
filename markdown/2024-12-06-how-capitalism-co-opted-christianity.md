@@ -2,7 +2,10 @@
 layout: post
 title: "How Capitalism Co-opted Christianity"
 subtitle: "The Cult Of Capitalism - Part 1"
-date: 2024-12-06
+date: "2024-12-06"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/how-capitalism-co-opted-christianity"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd7d4ee9-1a7a-4b69-ace7-739d70bf2faf_563x674.png"
 ---
 
 _The long version of this article series is available[on my Medium blog](https://medium.com/free-thinker/the-cult-of-capitalism-36e737add061) or to paid Substack subscribers._

@@ -2,7 +2,10 @@
 layout: post
 title: "Saw Gerrera"
 subtitle: "Andor The Anarchist - Part 5 - Saw Gerrera, The Anarchist"
-date: 2024-05-31
+date: "2024-05-31"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/saw-gerrera"
+image: "https://substackcdn.com/image/fetch/$s_!3Dov!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34ccb771-986c-405b-85c7-fc35f36106f7_790x494.png"
 ---
 
 _You may wish to read[the first](https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins), [second](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration), [third](https://peacefulrevolutionary.substack.com/p/nemiks-anarchist-manifesto) and [fourth article](https://peacefulrevolutionary.substack.com/p/the-origins-of-nemiks-manifesto) in this series if you have not already._
@@ -20,6 +23,8 @@ In this episode revolutionary leader Luthen Rael, has come to see Gerera on the 
 >  _Gerrera:_ ‘Petty? I am the only one with clarity of purpose.’
 > 
 >  _Luthen:_ ‘Well anarchy is a seductive concept. A bit of a luxury I’d argue to a man who is hiding in cold caves, and begging for spare parts.’
+
+[![YouTube video](https://img.youtube.com/vi/M9t-2J4kAhA/hqdefault.jpg)](https://www.youtube.com/watch?v=M9t-2J4kAhA)
 
 Gerrera doesn’t correct Luthen we he is called an Anarchist. He doesn’t want a state or rulers. The Anarchy Luthen is speaking of here isn’t chaos, although the word anarchy has come to be associated with disorder and mayhem. Chaos isn’t a concept by itself, it is the lack of one. Chaos has no seductive principles, because it has no principles at all. Whereas Anarchy is a political philosophy
 
@@ -50,6 +55,8 @@ It was not long after this that the meeting with Luthen Rael we began with took 
 > ‘Let's call it…war.’
 > 
 > ―Saw Gerrera and Luthen Rael
+
+[![YouTube video](https://img.youtube.com/vi/dIK-AfEBym8/hqdefault.jpg)](https://www.youtube.com/watch?v=dIK-AfEBym8)
 
 ## Mon Mothma
 
@@ -110,6 +117,24 @@ However, unlike Whitaker, Gerrera is less interested in peace - at least while t
 In the next article we will return to Gerrera and Luthen Rael, and where Gerrera’s methods ultimately lead him.16
 
  _Read[the next article in this series](https://peacefulrevolutionary.substack.com/p/radical-star-wars-conclusions)._
+
+[
+
+## Radical Star Wars Conclusions
+
+](https://peacefulrevolutionary.substack.com/p/radical-star-wars-conclusions)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+June 7, 2024
+
+[![Radical Star Wars Conclusions](../images/saw-gerrera/96705a5f-8409-4d4a-b637-8a68ad3fb3b5_564x696.jpeg)](https://peacefulrevolutionary.substack.com/p/radical-star-wars-conclusions)
+
+You may wish to read the first, second, third, fourth and fifth article in this series if you have not already.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/radical-star-wars-conclusions)
 
 Subscribe
 

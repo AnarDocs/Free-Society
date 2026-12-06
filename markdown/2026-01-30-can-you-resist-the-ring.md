@@ -2,7 +2,10 @@
 layout: post
 title: "Can You Resist The Ring?"
 subtitle: "Can You Resist The Power Of The One Ring? Part 1"
-date: 2026-01-30
+date: "2026-01-30"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/can-you-resist-the-ring"
+image: "https://substackcdn.com/image/fetch/$s_!47xs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dee3850-e871-4f8d-b45b-42ba2b0b7d42_600x400.jpeg"
 ---
 
 ## The Test
@@ -521,6 +524,24 @@ In Tolkien’s story, the only solution is to destroy the Ring entirely - to mak
 
 
 Part 2 explores the twelve lessons about power embedded in this quiz - and why Tolkien wrote that ‘the most improper job of any man, even saints, is bossing other men.’
+
+[
+
+## The Lesson Of The Ring
+
+](https://peacefulrevolutionary.substack.com/p/the-lesson-of-the-ring)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+Feb 6
+
+[![The Lesson Of The Ring](../images/can-you-resist-the-ring/53c1835c-c203-4365-99c8-f3e9f7a12506_711x400.jpeg)](https://peacefulrevolutionary.substack.com/p/the-lesson-of-the-ring)
+
+The Political Philosophy Behind The Quiz
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-lesson-of-the-ring)
 
 Subscribe
 

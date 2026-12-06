@@ -2,7 +2,10 @@
 layout: post
 title: "Recognising Capitalist Propaganda"
 subtitle: "The difference between their story and reality"
-date: 2025-08-29
+date: "2025-08-29"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/recognising-capitalist-propaganda"
+image: "https://substackcdn.com/image/fetch/$s_!6L5R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa67921d-5a63-422a-8890-8e0421c04535_600x410.jpeg"
 ---
 
 _Another ‘meme smorgasbord’ I hope you like._

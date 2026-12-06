@@ -2,7 +2,10 @@
 layout: post
 title: "The Utopian Pravic Language"
 subtitle: "Le Guin's fictional language from The Dispossessed"
-date: 2024-08-28
+date: "2024-08-28"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-utopian-pravic-language"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59e944e1-3c6a-48a1-b69e-e174946be657_666x1000.jpeg"
 ---
 
 _A[shorter version of this article](https://justutopias.com/fictional-utopian-languages-part-ii-speedtalk-pravic/) previous appeared in ‘Just Utopias’._
@@ -56,6 +59,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/the-utopian-pravic-language?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _You may also be interested in:_
+
+[
+
+## How Anarres Works
+
+](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+April 26, 2024
+
+[![How Anarres Works](../images/the-utopian-pravic-language/cada8539-2c3d-4e6f-8a81-96783edbfae6_1600x1132.png)](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
+
+Thank you for your interest in coming to Anarres. Along with other instructions you would have received on Odo's teachings, the Pravic language, our history, and geography, this guide is here to help you adjust to the way we Odonians work (including you if you decide to stay with us).
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
 
 ## Dispossessed Article Series
 

@@ -2,7 +2,10 @@
 layout: post
 title: "Countries And Borders"
 subtitle: "Imaginary Lines On A Map"
-date: 2024-08-09
+date: "2024-08-09"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/countries-and-borders"
+image: "https://substackcdn.com/image/fetch/$s_!blqa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc1304b1-0f08-4f2c-922f-43be08e87b5c_1024x570.png"
 ---
 
 ## There are no countries.
@@ -77,9 +80,29 @@ Capitalism is challenged too when someone takes something they need to survive, 
 
 All of this is just a way of playing Let’s Pretend, but we can play a different game -
 
+[
+
+## Playing Pretend
+
+](https://peacefulrevolutionary.substack.com/p/playing-pretend)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+June 14, 2024
+
+[![Playing Pretend](../images/countries-and-borders/04ea5567-1212-463d-a793-9f9c9c11f952_1344x256.png)](https://peacefulrevolutionary.substack.com/p/playing-pretend)
+
+Lets play pretend. We'll pretend that pieces of paper have value and call it money. Then we'll take the paper away and just record the amount of this made up concept and call it credit. We'll make people work for these made up numbers to produce and use things that they could have had access to without these imaginary units of value. This we'll call
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/playing-pretend)
+
 Subscribe
 
 [Share](https://peacefulrevolutionary.substack.com/p/countries-and-borders?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+[![YouTube video](https://img.youtube.com/vi/d66xrf88yds/hqdefault.jpg)](https://www.youtube.com/watch?v=d66xrf88yds)
 
 ## This land was made for you and me
 
@@ -99,6 +122,8 @@ Nobody living can ever make me turn back - I'm free
 This land was made for you and me.
 
  _Woody Guthrie, 1940_
+
+[![YouTube video](https://img.youtube.com/vi/yWO84b1V1ug/hqdefault.jpg)](https://www.youtube.com/watch?v=yWO84b1V1ug)
 
 King Shahdov : In this country, rules are not imposed, they are wish of all free citizens.
 

@@ -2,7 +2,10 @@
 layout: post
 title: "From Abundance to Artificial Scarcity"
 subtitle: "Why Charity Can't Replace Community"
-date: 2025-07-02
+date: "2025-07-02"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/from-abundance-to-artificial-scarcity"
+image: "https://substackcdn.com/image/fetch/$s_!_5Bd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F819bc9b9-aafa-4cee-a381-5dfad2e46379_1613x922.webp"
 ---
 
 ## When Food Was Free

@@ -2,7 +2,10 @@
 layout: post
 title: "The Anarchist Jesus"
 subtitle: "Heathcote William's Radical Poem"
-date: 2023-09-03
+date: "2023-09-03"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-anarchist-jesus"
+image: "https://substackcdn.com/image/fetch/$s_!gsoc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6ff78e8-96d7-49a9-b76d-af00a11e6013_724x1024.png"
 ---
 
 > “Christianity in its true sense puts an end to the State. It was so understood from its very beginning, and for that Christ was crucified.”   
@@ -185,3 +188,21 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/the-anarchist-jesus?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _You may also appreciate -_
+
+[
+
+## Christianity Vs Capitalism
+
+](https://peacefulrevolutionary.substack.com/p/christianity-vs-capitalism)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+December 7, 2024
+
+[![Christianity Vs Capitalism](../images/the-anarchist-jesus/ed454cae-5a3c-48e8-8cbc-dd51ccc4fd06_532x600.jpeg)](https://peacefulrevolutionary.substack.com/p/christianity-vs-capitalism)
+
+Following on from the previous article, this is the second article in the sub-series, The Cult Of Capitalism. A full version is available to paid subscribers, or on my Medium blog.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/christianity-vs-capitalism)

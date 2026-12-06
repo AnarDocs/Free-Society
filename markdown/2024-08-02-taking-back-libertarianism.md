@@ -2,7 +2,10 @@
 layout: post
 title: "Taking Back Libertarianism"
 subtitle: "What's In A (Left-Wing) Word?"
-date: 2024-08-02
+date: "2024-08-02"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/taking-back-libertarianism"
+image: "https://substackcdn.com/image/fetch/$s_!K4ie!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F88d4b23b-b553-47db-aeac-26a40623b397_409x590.jpeg"
 ---
 
 To be a Libertarian is to be a Libertarian Socialist. That is to believe in being free of hierarchy and class, free of others owning you, or others owning what you need to survive.

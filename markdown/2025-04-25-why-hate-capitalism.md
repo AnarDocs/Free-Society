@@ -2,7 +2,10 @@
 layout: post
 title: "Why Hate Capitalism"
 subtitle: "Is Hate Against Capitalism Justified?"
-date: 2025-04-25
+date: "2025-04-25"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/why-hate-capitalism"
+image: "https://substackcdn.com/image/fetch/$s_!qHpE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad52a848-3036-4966-afc5-09c029a071d4_1920x1136.jpeg"
 ---
 
 ## Why Hate?
@@ -86,3 +89,5 @@ Subscribe
 ### Capitalism Series
 
 If you liked this consider reading more of my [series on Capitalism](https://peacefulrevolutionary.substack.com/about#§capitalism-series)
+
+[![YouTube video](https://img.youtube.com/vi/TY-1wmlfBJM/hqdefault.jpg)](https://www.youtube.com/watch?v=TY-1wmlfBJM)

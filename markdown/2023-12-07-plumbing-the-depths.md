@@ -2,7 +2,10 @@
 layout: post
 title: "Plumbing The Depths"
 subtitle: "Does Capitalism Really Work? Who For?"
-date: 2023-12-07
+date: "2023-12-07"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/plumbing-the-depths"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/6a489f85-d792-45ba-8226-f31106e88499_800x1422.jpeg"
 ---
 
 _I recently finished my four part series on how plumbing might work in an Anarchist world.1 But what does plumbing or indeed any job have to do with Anarchy?_

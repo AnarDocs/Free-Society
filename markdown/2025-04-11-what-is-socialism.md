@@ -1,9 +1,14 @@
 ---
 layout: post
 title: "What Is Socialism?"
-subtitle: "What's In A Word series #3"
-date: 2025-04-11
+subtitle: "What's In A Word video series #3"
+date: "2025-04-11"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/what-is-socialism"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e562951-dfff-4ad5-be5f-8a0053094bd1_600x338.jpeg"
 ---
+
+[![YouTube video](https://img.youtube.com/vi/DhEI7oi6F7Y/hqdefault.jpg)](https://www.youtube.com/watch?v=DhEI7oi6F7Y)
 
 So, Socialism … That's breadlines and gulags, right? — or is that goulash? — I always get those two mixed up. Or maybe it's Lenin and Stalin and cold wars and cold places like Siberia? Or perhaps it's Bernie Sanders and A.O.C. Or could it be hippies and liberals and punks and people wanting to steal your money? Could it be the government, and the more governmentish it is, the more Socialistish it is? Or possibly it's none of those things.
 

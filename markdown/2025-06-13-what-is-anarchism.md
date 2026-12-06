@@ -2,7 +2,10 @@
 layout: post
 title: "What Is Anarchism?"
 subtitle: "What's In A Word series #5"
-date: 2025-06-13
+date: "2025-06-13"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/what-is-anarchism"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a540323-7682-4c8b-ba6a-ffb00349b521_800x320.jpeg"
 ---
 
 > ‘What are you, an Anarchist?   
@@ -51,7 +54,7 @@ These are just some of them. But before we can define what Anarchism is we have 
 
 Like me Anarchists come in all kinds, shades and sizes. Here are some more contemporary Anarchist, a few of whom you may be familiar with:4
 
-![](../images/what-is-anarchism/3029ae6f-40f6-43b1-a1b8-262f747b2a7a_800x480.jpeg)20th-21st Century Anarchists
+![](../images/what-is-anarchism/bfe8c6a0-df56-46f9-9e5d-49b3cc8322ba_800x480.jpeg)20th-21st Century Anarchists
 
 See, they really do look like the rest of us. Some well known real-life Anarchists of the past include:5
 
@@ -99,7 +102,7 @@ Some positive phrases you might associate with Anarchism include:
 
 Some symbols you may associate with it include:
 
-![](../images/what-is-anarchism/3a540323-7682-4c8b-ba6a-ffb00349b521_800x320.jpeg)
+![](../images/what-is-anarchism/672109ef-c46b-405e-8ae9-f687da52f48e_800x320.jpeg)
 
 When it comes down to it there’s one definition of Anarchism all Anarchists and their detractors agree on: Anarchism is anti-hierarchy - it’s in the meaning of the word.
 
@@ -226,6 +229,8 @@ Keep dreaming!
 Subscribe
 
 [Share](https://peacefulrevolutionary.substack.com/p/what-is-anarchism?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+[![YouTube video](https://img.youtube.com/vi/fjCIWpfVdsk/hqdefault.jpg)](https://www.youtube.com/watch?v=fjCIWpfVdsk)
 
  _This article is part of the[Whats In A Word](https://peacefulrevolutionary.substack.com/about#§whats-in-a-word-series) series._
 

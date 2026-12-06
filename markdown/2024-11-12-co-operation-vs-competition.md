@@ -1,7 +1,11 @@
 ---
 layout: post
 title: "Co-operation Vs Competition"
-date: 2024-11-12
+subtitle: "A while ago I came up with the idea of writing a book titled, ‘The invention of competition: How the upper class met together in 1850 and invented competition in sports, education, and business, but only for everyone else except them, and how it has ruined the world ever since.’ But the title pretty much says it all by itself."
+date: "2024-11-12"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/co-operation-vs-competition"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffdd9bcf8-4dde-4d81-ab18-272e31b6571b_690x720.jpeg"
 ---
 
 A while ago I came up with the idea of writing a book titled, ‘The invention of competition: How the upper class met together in 1850 and invented competition in sports, education, and business, but only for everyone else except them, and how it has ruined the world ever since.’ But the title pretty much says it all by itself.1
@@ -46,6 +50,8 @@ Although I can’t write a whole article each time I respond to someone I tend t
 
  **Cooperation and Competition ( & Property) - George Carlin**
 
+[![YouTube video](https://img.youtube.com/vi/Gkc-QadX03k/hqdefault.jpg)](https://www.youtube.com/watch?v=Gkc-QadX03k)
+
 [Competition vs Cooperation - Re-education](https://youtu.be/JTbPn2YnDE4)
 
 [Why Cooperation beats Competition - Alfie Kohn](https://youtu.be/Jqcw_0v8ooE)
@@ -59,6 +65,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/co-operation-vs-competition?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _If you liked this article you might also enjoy this one:_
+
+[
+
+## The Myth Of Merit
+
+](https://peacefulrevolutionary.substack.com/p/the-myth-of-merit)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+October 11, 2024
+
+[![The Myth Of Merit](../images/co-operation-vs-competition/53146df3-dc40-4e1d-88c2-9e6771880688_800x779.jpeg)](https://peacefulrevolutionary.substack.com/p/the-myth-of-merit)
+
+After my last article in this series on the moral imperative to care for others, I wrote another article replying to objections someone raised to it. I had thought that would be enough to clarify the points I’d made, and hoped to skip straight to addressing how everyone’s needs should and could be met. But, in between I’ve received several responses in …
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-myth-of-merit)
 
 ### Entitlement Series
 

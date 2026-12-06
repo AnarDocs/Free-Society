@@ -2,7 +2,10 @@
 layout: post
 title: "Liberation From Work?"
 subtitle: "Learning About The Liberationists (Satire) - Part 4"
-date: 2025-11-28
+date: "2025-11-28"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/liberation-from-work"
+image: "https://substackcdn.com/image/fetch/$s_!D3vT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa03c9da7-ecb4-4994-abca-cb075194e07c_600x400.jpeg"
 ---
 
 _[Last time we learnt](https://peacefulrevolutionary.substack.com/p/liberation-from-centralisation) of our intrepid right-wing reporter’s visit to a coordination hub, and this time we learn about how work is organised on the island. Note: those who read the previous articles will of course realise this is satire._
@@ -233,4 +236,40 @@ Subscribe
 
  _You can read the next part of the story here:_
 
+[
+
+## Liberation From Education?
+
+](https://peacefulrevolutionary.substack.com/p/liberation-from-education)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+December 5, 2025
+
+[![Liberation From Education?](../images/liberation-from-work/552e4570-64d3-497b-85ef-67084f280391_600x338.jpeg)](https://peacefulrevolutionary.substack.com/p/liberation-from-education)
+
+Last time we learnt of our intrepid right-wing reporter’s visit to various workplaces, and this time we learn about how education functions on the island. Note: those who read the previous articles will of course realise this is satire.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/liberation-from-education)
+
  _This may also be of interest:_
+
+[
+
+## Who Will Do The Dirty Jobs After The Revolution? (Part 1)
+
+](https://peacefulrevolutionary.substack.com/p/who-will-do-the-dirty-jobs-after)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+November 25, 2023
+
+[![Who Will Do The Dirty Jobs After The Revolution? \(Part 1\)](../images/liberation-from-work/ebeedc15-58eb-433e-bb6f-1b5e105d270d_627x800.jpeg)](https://peacefulrevolutionary.substack.com/p/who-will-do-the-dirty-jobs-after)
+
+‘If they can get you asking the wrong questions, they don't have to worry about answers.’ –Thomas Pynchon, Gravity's Rainbow
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/who-will-do-the-dirty-jobs-after)

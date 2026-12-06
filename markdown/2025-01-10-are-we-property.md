@@ -2,7 +2,10 @@
 layout: post
 title: "Are We Property?"
 subtitle: "Can You Own Yourself?"
-date: 2025-01-10
+date: "2025-01-10"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/are-we-property"
+image: "https://substackcdn.com/image/fetch/$s_!_GDy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a09e19c-e91b-4d67-8f39-7d0a672c4bc5_910x802.jpeg"
 ---
 
 > ‘Said a capitalist, “Freedom's quite plain,  

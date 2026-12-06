@@ -2,7 +2,10 @@
 layout: post
 title: "Stateless Minds"
 subtitle: "A Utopian story in progress"
-date: 2023-08-27
+date: "2023-08-27"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/stateless-minds"
+image: "https://substackcdn.com/image/fetch/$s_!wm0W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf3ca64e-1873-498f-a170-af5f3c4af0ea_2458x1240.png"
 ---
 
 In my spare time I've been working on a novella about visiting aliens helping the world managing to narrowly avert environmental catastrophe, through convincing workers to abandon Capitalism and setup alternative sustainable structures. I've also been playing with the early stages of coding a game with an alternative path to bringing about the same ends.

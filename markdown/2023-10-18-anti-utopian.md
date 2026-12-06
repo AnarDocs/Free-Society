@@ -2,7 +2,10 @@
 layout: post
 title: "Anti-Utopian?"
 subtitle: "What Defines Anti-Utopianism?"
-date: 2023-10-18
+date: "2023-10-18"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/anti-utopian"
+image: "https://substackcdn.com/image/fetch/$s_!_g1m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff389b5ac-dfdd-4a6f-9789-24d18e8bda54_1406x1810.png"
 ---
 
 Today I came across the first book I've ever seen that explicitly states it is fighting against all things “Utopian”. It is by John L. Cooper, and is titled, “Wimpy, Weak and Woke: How truth can save America from Utopian destruction.” Cooper is the American vocalist of the Christian rock band Skillet, and he is on a campaign against what he calls Far-Left ideology, including “Utopianism” (as well as Marxism, Critical Race Theory, and Social Justic, whatever those things mean to him).

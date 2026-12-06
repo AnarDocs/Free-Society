@@ -2,7 +2,10 @@
 layout: post
 title: "How Not To Nazi"
 subtitle: "Saving yourself, your friends, family and self from fascism, dictatorships, totalitarianism, and other dystopian systems."
-date: 2025-09-19
+date: "2025-09-19"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/how-not-to-nazi"
+image: "https://substackcdn.com/image/fetch/$s_!CTbM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f62b701-46bc-4b4d-b1f7-d7e63caa1b62_533x400.jpeg"
 ---
 
 ## So You Don't Want To Be A Fascist?
@@ -104,6 +107,8 @@ These systems follow a predictable pattern: they concentrate power amongst a sma
 The question of what leads a person to accept, comply with, support, or even fight for fascism (and other oppressive systems) has always fascinated me. In my desire to understand this potential for some people to carry out such atrocities, I've read extensively on the subject, from Stanley Milgram's chilling experiments on _Obedience To Authority_ , to Daniel Goldhagen's controversial _Hitler's Willing Executioners_. I've tried to balance these explorations of humanity's capacity for evil with studies of the better angels of our human nature, such as Rutger Bregman's _Humankind_ and Peter Kropotkin's _Mutual Aid_.
 
 Yet despite all this reading, I'm still shocked that more people don't seem to ask themselves the question that a popular comedy sketch imagines SS Officers posing towards the end of the war: ‘Are we the baddies?’ The very fact that this Mitchell and Webb sketch resonates so powerfully suggests how rare genuine self-reflection becomes once we're caught up in a movement that feels righteous and necessary. 
+
+[![YouTube video](https://img.youtube.com/vi/h242eDB84zY/hqdefault.jpg)](https://www.youtube.com/watch?v=h242eDB84zY)
 
 #### The Parlour Game of ‘Who Goes Nazi?'
 

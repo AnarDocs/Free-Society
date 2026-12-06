@@ -2,10 +2,11 @@
 layout: post
 title: "An Anarchist Christmas"
 subtitle: "Ruth Kinna Wishes Us A Jolly Kropotkin Christmas!"
-date: 2024-12-25
+date: "2024-12-25"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/an-anarchist-christmas"
+image: "https://substackcdn.com/image/fetch/$s_!_f6p!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97b3d9b1-dda5-47c4-9c8a-b9f37f33621c_460x398.png"
 ---
-
-![Can we reclaim Christmas for the masses? Credit: Grace Wilson/STRIKE! magazine.](../images/an-anarchist-christmas/97b3d9b1-dda5-47c4-9c8a-b9f37f33621c_460x398.png)
 
 _Can we reclaim Christmas for the masses? Art Credit: Grace Wilson/STRIKE! magazine._
 

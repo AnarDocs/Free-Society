@@ -2,7 +2,10 @@
 layout: post
 title: "Scaling Up Freedom"
 subtitle: "Why Anarchism Works Beyond Small Communities"
-date: 2025-08-15
+date: "2025-08-15"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/scaling-up-freedom"
+image: "https://substackcdn.com/image/fetch/$s_!qZ_4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bba0a6f-e043-4f2a-984d-509f7e52b6df_601x400.png"
 ---
 
 ## The Myth of Necessary Hierarchy

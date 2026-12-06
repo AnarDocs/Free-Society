@@ -2,7 +2,10 @@
 layout: post
 title: "What Is Capitalism?"
 subtitle: "Whence Came Capitalism & What Did It Originally Mean (Part 1)"
-date: 2024-09-20
+date: "2024-09-20"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/what-is-capitalism"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0907f396-96cc-4ac0-a83b-797eddafdb2b_925x1162.jpeg"
 ---
 
 It seems that several times a week now I get told, ‘That’s not Capitalism’, ‘You don’t know what Capitalism is’, or ‘Capitalism really is this instead.’ I suppose it is my own fault for starting a regular series titled, ‘Reasons To Hate Capitalism’, and just presuming that everyone will know what the term means. Most do, but there are enough people taking exception to my use of the word that I feel I need to clarify the definition once and for all.
@@ -110,6 +113,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/what-is-capitalism?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 Here is the second part of this series:
+
+[
+
+## The Father Of Capitalism
+
+](https://peacefulrevolutionary.substack.com/p/adam-smith-father-of-capitalism)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+September 27, 2024
+
+[![The Father Of Capitalism](../images/what-is-capitalism/5c33189f-7ca8-418c-b483-4a11c2a23e36_560x314.jpeg)](https://peacefulrevolutionary.substack.com/p/adam-smith-father-of-capitalism)
+
+This is the next in the series of ‘What Is Capitalism?’. See the previous article for the origins of the term.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/adam-smith-father-of-capitalism)
 
 ### Capitalism Series
 

@@ -2,7 +2,10 @@
 layout: post
 title: "The Plumbing Revolution"
 subtitle: "Who Will Do The Dirty Jobs After The Revolution? (Part 4 - A Story)"
-date: 2023-12-01
+date: "2023-12-01"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-plumbing-revolution"
+image: "https://substackcdn.com/image/fetch/$s_!hody!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa78af570-516e-4684-972d-2ae9bc2afbea_1113x815.png"
 ---
 
 _The grey-haired lecturer stood at the front of the hall, paused for a moment, knowing he was nearing the culmination of his lesson, and looked to see if he had the students attention before continuing:_
@@ -66,6 +69,24 @@ For those who didn't hear he said that, if no-one did the plumbing then eventual
  _The teacher rolled his eyes recounting Mario's last remark, but Luigi took his joke in good humour, knowing it was good natured, and retorted with his own remark about Mario’s bad habits. With that the lesson ended. The plumbing continued to be done. The community continued to work together to see everyones needs were met, and the idea that plumbers (who had been so important to the revolution) were once not as highly respected as they were today, became a part of history, which people were reminded of on every Plumbers Day, and were forever grateful for._
 
  _See Parts[One](https://open.substack.com/pub/peacefulrevolutionary/p/who-will-do-the-dirty-jobs-after?r=25vj2b), [Two](https://open.substack.com/pub/peacefulrevolutionary/p/who-will-do-the-dirty-jobs-after-7f3?r=25vj2b) & [Three](https://open.substack.com/pub/peacefulrevolutionary/p/who-will-do-the-dirty-jobs-after-f7b?r=25vj2b) of an article looking into “The Supposed Problem Of Plumbers Without Capitalism” & I’ve added a follow up article, “[Plumbing The Depths](https://peacefulrevolutionary.substack.com/p/plumbing-the-depths)”_
+
+[
+
+## Plumbing The Depths
+
+](https://peacefulrevolutionary.substack.com/p/plumbing-the-depths)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+December 7, 2023
+
+[![Plumbing The Depths](../images/the-plumbing-revolution/6a489f85-d792-45ba-8226-f31106e88499_800x1422.jpeg)](https://peacefulrevolutionary.substack.com/p/plumbing-the-depths)
+
+I recently finished my four part series on how plumbing might work in an Anarchist world. But what does plumbing or indeed any job have to do with Anarchy?
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/plumbing-the-depths)
 
 Subscribe
 

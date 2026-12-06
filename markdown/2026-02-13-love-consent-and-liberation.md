@@ -2,7 +2,10 @@
 layout: post
 title: "Love, Consent, and Liberation"
 subtitle: "Why Healthy Relationships Are Better With Anarchy"
-date: 2026-02-13
+date: "2026-02-13"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/love-consent-and-liberation"
+image: "https://substackcdn.com/image/fetch/$s_!Viit!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F88e96625-9e41-4517-bc7d-63e4effaed26_600x386.jpeg"
 ---
 
 _A Valentine’s Day reflection on what makes relationships – personal and political – healthy and worth having_
@@ -243,3 +246,21 @@ Text within this block will maintain its original spacing when published
     For anarchy is for lovers.
     
     _Alexander Shaumyan_
+
+[
+
+## Love Is Anarchist
+
+](https://peacefulrevolutionary.substack.com/p/love-is-anarchist)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+February 14, 2025
+
+[![Love Is Anarchist](../images/love-consent-and-liberation/9f2730b8-d440-4cb8-a454-fcfa423c40eb_381x400.jpeg)](https://peacefulrevolutionary.substack.com/p/love-is-anarchist)
+
+Many A True Word Spoken In Jest
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/love-is-anarchist)

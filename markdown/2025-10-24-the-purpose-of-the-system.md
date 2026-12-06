@@ -2,7 +2,10 @@
 layout: post
 title: "The Purpose Of The System"
 subtitle: "The Purpose of a System is What It Does (Not What It Claims to Do)"
-date: 2025-10-24
+date: "2025-10-24"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-purpose-of-the-system"
+image: "https://substackcdn.com/image/fetch/$s_!R3KG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbb877dd-e60d-4932-aee3-bb5ae79cf136_554x600.jpeg"
 ---
 
 ## IBM’s Turkeys - Poultry Or Profits?

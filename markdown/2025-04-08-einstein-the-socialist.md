@@ -2,7 +2,10 @@
 layout: post
 title: "Einstein The Socialist"
 subtitle: "Notable Socialists #1"
-date: 2025-04-08
+date: "2025-04-08"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/einstein-the-socialist"
+image: "https://substackcdn.com/image/fetch/$s_!Xnjw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7899fe29-da0b-4496-bc16-0c33eeff1059_300x400.jpeg"
 ---
 
 ## **Albert Einstein**

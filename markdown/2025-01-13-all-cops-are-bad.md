@@ -1,8 +1,11 @@
 ---
 layout: post
 title: "All Cops Are Bad?"
-subtitle: "Or some other Bad word?"
-date: 2025-01-13
+subtitle: "Or some other B word?"
+date: "2025-01-13"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/all-cops-are-bad"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F90db0741-748f-4e81-9340-a5ec56e0e9be_640x793.png"
 ---
 
 _In the absence of my daily ‘Reasons To Hate Capitalism’ notes this week, here is a collection of quotes about ACAB below:_

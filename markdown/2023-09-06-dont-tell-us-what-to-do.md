@@ -2,7 +2,10 @@
 layout: post
 title: "Don't Tell Us What To Do"
 subtitle: "An Anarchist Slogan?"
-date: 2023-09-06
+date: "2023-09-06"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/dont-tell-us-what-to-do"
+image: "https://substackcdn.com/image/fetch/$s_!GWqs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20a5c523-9a33-4fa1-bbb0-4df8ebc92131_1072x693.jpeg"
 ---
 
 I often look out for Anarchist symbols and slogans when I'm visiting a different country. Almost every time I pass a wall with graffiti on it, or a lamppost covered in stickers, I see if there is an A with a circle around it, a red-and-black flag, or even the phrase “A better world is possible.” It gives me hope that there are others who are rejecting hierarchy, and striving for a future free from domination. In the last couple years I've begun to travel in Europe I've seen many such signs in France, Portugal and Greece. However, on my recent trip to Croatia I didn't see any, despite going out of my way to find them. That may be because they were quickly cleaned up in Dubrovnik old town, or simply because I didn't understand Anarchist slogans written in local languages.1

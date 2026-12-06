@@ -2,7 +2,10 @@
 layout: post
 title: "Silence Is A Commons"
 subtitle: "Ivan Illich's prophetic 1982 talk on the commons vs technology"
-date: 2024-03-28
+date: "2024-03-28"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/silence-is-a-commons"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/d01c0462-15e2-4212-9801-ae1d6384da03_953x1201.jpeg"
 ---
 
 ### **Computers are doing to communication what fences did to pastures and cars did to streets.**

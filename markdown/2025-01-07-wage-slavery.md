@@ -2,7 +2,10 @@
 layout: post
 title: "Wage Slavery"
 subtitle: "Is It Real Slavery?"
-date: 2025-01-07
+date: "2025-01-07"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/wage-slavery"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b357549-0959-4cdf-a542-3381330ed636_1200x859.png"
 ---
 
 _In the absence of my daily ‘Reasons To Hate Capitalism’ notes this week, here is a collection of quotes about Wage Slavery below:_

@@ -1,7 +1,11 @@
 ---
 layout: post
 title: "Capitalism Killed The Gaiety"
-date: 2024-06-28
+subtitle: "The Gaiety was a cinema in Knowle West, on the Wells Road in Bristol, England."
+date: "2024-06-28"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/capitalism-killed-the-gaiety"
+image: "https://substackcdn.com/image/fetch/$s_!bZro!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F639c05a8-0816-47e9-b380-1debbc6b289e_640x462.png"
 ---
 
 The Gaiety was a cinema in Knowle West, on the Wells Road in Bristol, England. It opened in 1933. When my grandparents went to the Gaiety it could seat 800 people, the walls had paintings of the landing of King Charles in Morocco, and it had a dance hall upstairs. It had begun to lose some of its sheen when my parents went there, and was run down the first time I went. But it was the closest cinema to us and it was cheap.
@@ -23,6 +27,8 @@ Capitalism and greed killed the Gaiety. A company whose sole purpose was to make
 I don’t believe that this the way the world should work. But back then I didn’t fully understand the powers and forces and systems in place that make and keep things like this happening. I’ve had a lot of time to think about it and ask questions and find answers about it since.
 
 A few weeks ago I helped organised a meet-up where we put on the film, ‘La Belle Verte’, a funny French movie with a serious message about a better world, one without money, and how silly us humans are for centring our lives on something so imaginary. I made popcorn and brought some treats, and everyone had fun, and not a penny was charged for entry or snacks.
+
+[![YouTube video](https://img.youtube.com/vi/xB1HHt-gfa8/hqdefault.jpg)](https://www.youtube.com/watch?v=xB1HHt-gfa8)
 
 Subscribe
 

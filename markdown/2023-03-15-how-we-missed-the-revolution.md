@@ -2,7 +2,10 @@
 layout: post
 title: "How We Missed The Revolution"
 subtitle: "By Angela Freeman, Reporter for the Washington Beacon"
-date: 2023-03-15
+date: "2023-03-15"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/how-we-missed-the-revolution"
+image: "https://substackcdn.com/image/fetch/$s_!xCTv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9053c3b2-6576-4dd5-8192-3ff064616b4b_640x640.webp"
 ---
 
 This May Day was supposed to be different. Millions of people had planned to commemorate it with a march on Washington. Then there were the rumors that it wasn’t going to stop at the steps of the capital, but carry on into the chambers of power themselves. There was also talk of a sit-in at every major government institution, that would last until power was turned back to the people.
@@ -77,6 +80,8 @@ Subscribe
 
 
 Colourised image credit: https://www.reddit.com/r/SocialistRA/comments/uwnodr/this_colorized_pictures_of_the_spanish_revolution/
+
+[![YouTube video](https://img.youtube.com/vi/XUi580gA5BQ/hqdefault.jpg)](https://www.youtube.com/watch?v=XUi580gA5BQ)
 
 Tags: #revolution #censorship #privacy
 

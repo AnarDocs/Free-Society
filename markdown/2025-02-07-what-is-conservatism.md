@@ -2,10 +2,15 @@
 layout: post
 title: "What Is Conservatism?"
 subtitle: "What's In A Word #1"
-date: 2025-02-07
+date: "2025-02-07"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/what-is-conservatism"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/c2feef46-c4a9-420f-b30f-4786d5e17ab0_495x375.jpeg"
 ---
 
 _What’s In A Word is a monthly vidcast series on frequently misunderstood political and philosophical terms. Except when it is trying to be humorous it strives to be accurate and informative._
+
+[![YouTube video](https://img.youtube.com/vi/tvCh6iS7QnY/hqdefault.jpg)](https://www.youtube.com/watch?v=tvCh6iS7QnY)
 
 The word conservative originally meant ‘to conserve’ and some argue it still does. Although what is being conserved and why it needs conserving is the larger question I hope to answer later, there are also other understandings of the word.
 

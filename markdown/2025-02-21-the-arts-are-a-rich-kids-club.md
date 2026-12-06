@@ -2,7 +2,10 @@
 layout: post
 title: "The Arts Are A Rich Kids' Club"
 subtitle: "Reasons To Hate Capitalism #98 - The Wealthy Control Our Culture"
-date: 2025-02-21
+date: "2025-02-21"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-arts-are-a-rich-kids-club"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7074f085-7313-4c6f-9424-422e129506e6_459x600.jpeg"
 ---
 
 _This is the second in a series of video versions of ‘Reasons To Hate Capitalism’ produced by[Counter-Intuitive](https://audiopervert.substack.com/). _

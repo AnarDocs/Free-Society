@@ -2,7 +2,10 @@
 layout: post
 title: "Liberation From Education?"
 subtitle: "Learning About The Liberationists (Satire) - Part 5"
-date: 2025-12-05
+date: "2025-12-05"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/liberation-from-education"
+image: "https://substackcdn.com/image/fetch/$s_!4dgI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F552e4570-64d3-497b-85ef-67084f280391_600x338.jpeg"
 ---
 
 _[Last time we learnt](https://peacefulrevolutionary.substack.com/p/liberation-from-work) of our intrepid right-wing reporter’s visit to various workplaces, and this time we learn about how education functions on the island. Note: those who read the previous articles will of course realise this is satire._
@@ -220,3 +223,21 @@ Subscribe
 See - <https://anarwiki.org/wiki/Anarchism_And_Education>
 
 _You can read the next part of the story here:_
+
+[
+
+## Liberation From Illness?
+
+](https://peacefulrevolutionary.substack.com/p/liberation-from-illness)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+December 12, 2025
+
+[![Liberation From Illness?](../images/liberation-from-education/b2c1e3f2-e851-43d9-822c-0b5585e45c91_600x337.jpeg)](https://peacefulrevolutionary.substack.com/p/liberation-from-illness)
+
+Last time we learnt of our intrepid right-wing reporter’s visit to various educational settings, and this time we learn about how healthcare functions on the island. Note: those who read the previous articles will of course realise this is satire.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/liberation-from-illness)

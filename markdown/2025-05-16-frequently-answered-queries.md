@@ -2,7 +2,10 @@
 layout: post
 title: "Frequently Answered Queries"
 subtitle: "What Do People Ask Me Most Often"
-date: 2025-05-16
+date: "2025-05-16"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/frequently-answered-queries"
+image: "https://substackcdn.com/image/fetch/$s_!JDnL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feddd6a8e-bb38-4517-a261-b5fecdc5f23d_952x576.jpeg"
 ---
 
 Text within this block will maintain its original spacing when published

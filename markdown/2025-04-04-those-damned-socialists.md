@@ -2,14 +2,17 @@
 layout: post
 title: "Those Damned Socialists"
 subtitle: "From Einstein to Gandhi, H.G. Wells to Orwell, Luther-King to Mandela - Famous Socialists Defend Their Views"
-date: 2025-04-04
+date: "2025-04-04"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/those-damned-socialists"
+image: "https://substackcdn.com/image/fetch/$s_!LuqL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc78af06f-3424-46a3-83b5-d7f24fdf40f8_1236x851.jpeg"
 ---
 
 I have compiled and edited essays in a new book:
 
 ##  **Those Damned Socialists!**
 
- _Albert Einstein, George Orwell, Oscar Wilde, Helen Keller, Martin Luther King, Nelson Mandela, Oscar Wilde, and others write about their Socialist views._
+ _Albert Einstein, George Orwell, Oscar Wilde, Helen Keller, Martin Luther King, Nelson Mandela, and others write about their Socialist views._
 
 ![](../images/those-damned-socialists/c78af06f-3424-46a3-83b5-d7f24fdf40f8_1236x851.jpeg) Thanks to Jen for this cover design and her patience with this project
 
@@ -50,6 +53,24 @@ However, it is only through our generation and future ones acting on these princ
  **Buy Now -[Paperback](https://www.lulu.com/shop/nate-taylor/those-damned-socialists/paperback/product-kvwq5wd.html?page=1&pageSize=4) | [eBook](https://www.lulu.com/shop/nate-taylor/those-damned-socialists/ebook/product-2m48rdd.html?page=1&pageSize=4)**
 
  _The book’s conclusion has been previously posted here:_
+
+[
+
+## Socialism – An Introduction
+
+](https://peacefulrevolutionary.substack.com/p/socialism-an-introduction)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+August 19, 2023
+
+[![Socialism – An Introduction](../images/those-damned-socialists/2d4d33b2-1ec7-4fda-86e4-b689282d4052_1410x2250.jpeg)](https://peacefulrevolutionary.substack.com/p/socialism-an-introduction)
+
+Preface
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/socialism-an-introduction)
 
 Subscribe
 

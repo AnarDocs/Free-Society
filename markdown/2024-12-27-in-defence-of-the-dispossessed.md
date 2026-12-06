@@ -2,7 +2,10 @@
 layout: post
 title: "In Defence Of The Dispossessed"
 subtitle: "Why Some Don't Like Ursula Le Guin's Utopia & Others Love It"
-date: 2024-12-27
+date: "2024-12-27"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/in-defence-of-the-dispossessed"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/3c7973b7-5f8e-4f8e-a0ec-e0a879a6f57c_646x1000.jpeg"
 ---
 
 ## What is the Dispossessed?
@@ -259,6 +262,24 @@ Commenting on her own work in Ben Bova's The Best of the Nebulas collection.
 
 See How Anarres Works:
 
+[
+
+## How Anarres Works
+
+](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+April 26, 2024
+
+[![How Anarres Works](../images/in-defence-of-the-dispossessed/cada8539-2c3d-4e6f-8a81-96783edbfae6_1600x1132.png)](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
+
+Thank you for your interest in coming to Anarres. Along with other instructions you would have received on Odo's teachings, the Pravic language, our history, and geography, this guide is here to help you adjust to the way we Odonians work (including you if you decide to stay with us).
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
+
 10
 
 ‘The drought that began in the summer of 163 met no relief in winter. By the summer of 164 there was hardship, and the threat of disaster if the drought went on. Rationing was strict; labor drafts were imperative. The struggle to grow enough food and to get the food distributed became conclusive, desperate.’
@@ -266,6 +287,24 @@ See How Anarres Works:
 11
 
 For the formula used see:
+
+[
+
+## The Utopian Pravic Language
+
+](https://peacefulrevolutionary.substack.com/p/the-utopian-pravic-language)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+August 28, 2024
+
+[![The Utopian Pravic Language](../images/in-defence-of-the-dispossessed/59e944e1-3c6a-48a1-b69e-e174946be657_666x1000.jpeg)](https://peacefulrevolutionary.substack.com/p/the-utopian-pravic-language)
+
+A shorter version of this article previous appeared in ‘Just Utopias’.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-utopian-pravic-language)
 
 12
 

@@ -2,7 +2,10 @@
 layout: post
 title: "Organising Without Rulers"
 subtitle: "Authority Vs Hierarchy"
-date: 2025-01-22
+date: "2025-01-22"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/organising-without-rulers"
+image: "https://substackcdn.com/image/fetch/$s_!68fh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e02e733-0130-438f-b284-b3e1d2ae2b84_480x600.jpeg"
 ---
 
 _This is one of my occasional mid-week less formal articles, often based on conversations or debates begun in comments / notes / toots. I often find others questions and objections show me what I haven’t adequately covered and lets me know what needs further explanation. I enjoy the challenge of responding to criticism, sometimes it’s humbling, sometimes reaffirming, but usually interesting, and if something is right it shouldn’t fear challenge, and if it is wrong we shouldn’t fear challenging it._

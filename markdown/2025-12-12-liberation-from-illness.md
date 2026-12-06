@@ -2,7 +2,10 @@
 layout: post
 title: "Liberation From Illness?"
 subtitle: "Learning About The Liberationists (Satire) - Part 6"
-date: 2025-12-12
+date: "2025-12-12"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/liberation-from-illness"
+image: "https://substackcdn.com/image/fetch/$s_!dGd-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2c1e3f2-e851-43d9-822c-0b5585e45c91_600x337.jpeg"
 ---
 
 _[Last time we learnt](https://peacefulrevolutionary.substack.com/p/liberation-from-education) of our intrepid right-wing reporter’s visit to various educational settings, and this time we learn about how healthcare functions on the island. Note: those who read the previous articles will of course realise this is satire._
@@ -248,3 +251,21 @@ Some of this is also covered in the following article:
 <https://peacefulrevolutionary.substack.com/i/155448067/an-expertise-example>
 
  _You can read the next part of the story here:_
+
+[
+
+## Liberation From Justice?
+
+](https://peacefulrevolutionary.substack.com/p/liberation-from-justice)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+December 19, 2025
+
+[![Liberation From Justice?](../images/liberation-from-illness/97226016-f8ea-4862-bda7-6883ab2bf873_600x354.jpeg)](https://peacefulrevolutionary.substack.com/p/liberation-from-justice)
+
+Last time we learnt of our intrepid right-wing reporter’s visit to healthcare facilities, and this time we learn about how justice and defence function on the island. Note: those who read the previous articles will of course realise this is satire.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/liberation-from-justice)

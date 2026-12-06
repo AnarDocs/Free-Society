@@ -2,7 +2,10 @@
 layout: post
 title: "For Love Nor Money"
 subtitle: "An Anti-Money Meme Smorgasbord"
-date: 2024-12-16
+date: "2024-12-16"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/for-love-nor-money"
+image: "https://substackcdn.com/image/youtube/w_728,c_limit/8rh3xPatEto"
 ---
 
 _In the absence of daily ‘Reasons To Hate Capitalism’ for the next month I’m sharing some themed meme and quotes collections I hope you enjoy below._
@@ -67,6 +70,8 @@ This festive season find and spread happiness - it is a radically anti-capitalis
 
 ![‘The economics of the future are somewhat different. You see, money doesn't exist in the 24th century.’ ‘No money? You mean, you don't get paid?’ ‘The acquisition of wealth is no longer the driving force in our lives. We work to better ourselves and the rest of humanity.’ - Star Trek, First Contact, 1996](../images/for-love-nor-money/f107f390-38ad-46a6-abe4-97adfbd62f87_582x768.png) _Star Trek, First Contact, 1996_
 
+[![YouTube video](https://img.youtube.com/vi/8rh3xPatEto/hqdefault.jpg)](https://www.youtube.com/watch?v=8rh3xPatEto)
+
 ![When we talk of a moneyless society, we are not talking about barter. We are talking about a completely tradeless society. It is time for us to move beyond the primitive notion of exchange altogether. Exchange is merely the product of scarcity to meet our basic needs, which theoretically, has already been eliminated for quite some time. - Sustainable Human Gift Economy](../images/for-love-nor-money/0a197462-4baf-4f21-b346-c2248395659d_640x635.png)
 
 ![A World Without Money: IS FEASIBLE Because technology can and already does do most of the hard work for us now. IS BETTER Because everyone can access what they need, and we don't need to compete, trash the planet or go to war for profit. IS POSSIBLE Because we are a social species that naturally prefer cooperation once our basic needs are met. IS INEVITABLE Because technology is killing paid labour, and global debts can mathematically never be repaid. - Unknown](../images/for-love-nor-money/761a310a-9165-45a5-b3ce-00232ddd86ee_750x762.png)
@@ -77,4 +82,8 @@ Subscribe
 
 And now for your 80s playlist -
 
+[![YouTube video](https://img.youtube.com/vi/CXA0I9UfWEU/hqdefault.jpg)](https://www.youtube.com/watch?v=CXA0I9UfWEU)[![YouTube video](https://img.youtube.com/vi/_2TEBBGYDz4/hqdefault.jpg)](https://www.youtube.com/watch?v=_2TEBBGYDz4)[![YouTube video](https://img.youtube.com/vi/1t-gK-9EIq4/hqdefault.jpg)](https://www.youtube.com/watch?v=1t-gK-9EIq4)[![YouTube video](https://img.youtube.com/vi/DrUB0g8Vjgg/hqdefault.jpg)](https://www.youtube.com/watch?v=DrUB0g8Vjgg)
+
 Or I prefer the original -
+
+[![YouTube video](https://img.youtube.com/vi/nC0sEoBKKy0/hqdefault.jpg)](https://www.youtube.com/watch?v=nC0sEoBKKy0)

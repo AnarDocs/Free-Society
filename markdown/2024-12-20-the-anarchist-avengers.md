@@ -2,7 +2,10 @@
 layout: post
 title: "The Anarchist Avengers"
 subtitle: "From Spanish Civil War to Infinity War - Two Struggles Against Authoritarian Power"
-date: 2024-12-20
+date: "2024-12-20"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-anarchist-avengers"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4f66d70-dabc-4370-8af3-bcbfbc93938e_800x450.jpeg"
 ---
 
 ## The Spanish Civil War and Its Avengers

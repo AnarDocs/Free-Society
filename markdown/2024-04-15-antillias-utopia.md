@@ -2,7 +2,10 @@
 layout: post
 title: "Antillia's Utopia"
 subtitle: "What if Le Guin's The Dispossessed was set on Earth?"
-date: 2024-04-15
+date: "2024-04-15"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/antillias-utopia"
+image: "https://substackcdn.com/image/fetch/$s_!LBE4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0758c346-43c8-4f2b-8b36-6b3619ea394a_486x486.jpeg"
 ---
 
 ## Background
@@ -133,6 +136,24 @@ Subscribe
 
 
 If you liked this article you might also like - 
+
+[
+
+## How Anarres Works
+
+](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+April 26, 2024
+
+[![How Anarres Works](../images/antillias-utopia/cada8539-2c3d-4e6f-8a81-96783edbfae6_1600x1132.png)](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
+
+Thank you for your interest in coming to Anarres. Along with other instructions you would have received on Odo's teachings, the Pravic language, our history, and geography, this guide is here to help you adjust to the way we Odonians work (including you if you decide to stay with us).
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/how-anarres-works)
 
 ## Dispossessed Article Series
 

@@ -2,7 +2,10 @@
 layout: post
 title: "Five Questions Of Power"
 subtitle: "How Do We Answer Them?"
-date: 2023-09-10
+date: "2023-09-10"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/five-questions-of-power"
+image: "https://substackcdn.com/image/fetch/$s_!PHJC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b1013a-7cb5-4875-bf04-387ad57c0f99_1200x597.jpeg"
 ---
 
 When I was younger and imagined that party politics might be a way to help change the world for the better, I admired Tony Benn (a British Labour party Member of Parliament) in a way I did few other politicians. He was a hereditary Lord who fought for the right to renounce his title, he made moral stands - such as against the Iraq war - when it wasn't popular and cost him standing, he seems to have acted with the noblest of intentions, and in many of his predictions of the consequences of governmental policies he proved to be right. When I used to have political discussions and people would say to me that all politicians were crooks I'd hold him up as one of the good exceptions, and even those who didn't agree with his policies seemed to respect his integrity. Even when I was beginning to question those who claimed the right to hold high political positions I found his Five Questions For Those In Power particularly impressive. He said that we should be able to ask these of anyone in any position over us:
@@ -74,6 +77,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/five-questions-of-power?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _A related article:_
+
+[
+
+## Any Justification For Hierarchy?
+
+](https://peacefulrevolutionary.substack.com/p/justification-for-hierarchy)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+August 23, 2024
+
+[![Any Justification For Hierarchy?](../images/five-questions-of-power/ed490d47-327a-4fb2-b00a-987c65940497_862x575.jpeg)](https://peacefulrevolutionary.substack.com/p/justification-for-hierarchy)
+
+Is anyone justified in having power over someone else?
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/justification-for-hierarchy)
 
 ### Hierarchy Series
 

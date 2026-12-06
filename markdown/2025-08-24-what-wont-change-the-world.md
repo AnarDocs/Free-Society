@@ -2,7 +2,10 @@
 layout: post
 title: "What Won't Change The World"
 subtitle: "Why Political Parties & Voting Doesn’t Work"
-date: 2025-08-24
+date: "2025-08-24"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/what-wont-change-the-world"
+image: "https://substackcdn.com/image/fetch/$s_!hj4L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a0ff25a-29b2-464f-892b-ff674bc8b41b_526x372.jpeg"
 ---
 
 ## Why Reform Isn't Enough

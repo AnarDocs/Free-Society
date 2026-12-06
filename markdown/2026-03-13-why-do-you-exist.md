@@ -2,7 +2,10 @@
 layout: post
 title: "Why Do You Exist?"
 subtitle: "Philosophical & Political Purposes For Your Life"
-date: 2026-03-13
+date: "2026-03-13"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/why-do-you-exist"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/2f541bbc-acbb-4135-9855-b30b905a2b96_600x265.jpeg"
 ---
 
 ![](../images/why-do-you-exist/c03416fc-acf1-49cf-adc0-74a5b34523eb_600x235.jpeg)
@@ -166,7 +169,7 @@ The promise is that once we develop productive forces sufficiently, we’ll reac
 
 In his early _Economic and Philosophical Manuscripts_ (1844), Marx argues that productive labour is fundamental to human nature - that humans distinguish themselves from animals through conscious, productive activity. His famous phrase ‘from each according to ability‘ from _Critique of the Gotha Programme_ (1875) centres productive contribution as the basis of communist society. Marx’s entire critique assumes that being separated from productive labour is a fundamental harm, that we’re defined by what we produce.
 
-Marx distinguished between _labour under capitalism_ (alienated, forced drudgery) and _freely chosen creative production_. His vision wasn’t of everyone being worker-drones, but of people freely developing their capacities. In _The German Ideology_ , he imagines communist society allowing someone to ‘hunt in the morning, fish in the afternoon, rear cattle in the evening, criticise after dinner ... without ever becoming hunter, fisherman, shepherd or critic.‘
+Marx distinguished between _labour under capitalism_ (alienated, forced drudgery) and _freely chosen creative production_. His vision wasn’t of everyone being worker-drones, but of people freely developing their capacities. In _The German Ideology_ , he imagines communist society allowing someone to ‘hunt in the morning, fish in the afternoon, rear cattle in the evening, criticise after dinner ... without ever becoming hunter, fisherman, shepherd or critic.’
 
 This sounds liberating. You’re not trapped in a single occupation, not defined by your job title, free to pursue various activities as you choose. But notice: you’re still doing things, producing, being active. Marx’s vision of freedom is freedom to engage in varied productive activities, not freedom from the expectation of productivity itself. But, this just means you exist to be a productive worker until Communism is fully achieved:
 
@@ -241,3 +244,21 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/why-do-you-exist?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _This article might also be of interest:_
+
+[
+
+## The Purpose Of The System
+
+](https://peacefulrevolutionary.substack.com/p/the-purpose-of-the-system)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+October 24, 2025
+
+[![The Purpose Of The System](../images/why-do-you-exist/fbb877dd-e60d-4932-aee3-bb5ae79cf136_554x600.jpeg)](https://peacefulrevolutionary.substack.com/p/the-purpose-of-the-system)
+
+IBM’s Turkeys - Poultry Or Profits?
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-purpose-of-the-system)

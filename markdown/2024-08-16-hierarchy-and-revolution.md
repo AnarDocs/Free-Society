@@ -2,7 +2,10 @@
 layout: post
 title: "Hierarchy And Revolution"
 subtitle: "Looking at Leninism vs Anarchism - Part 1"
-date: 2024-08-16
+date: "2024-08-16"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/hierarchy-and-revolution"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8628c9b1-0cee-45a9-9a1b-4ea5350d9601_430x343.jpeg"
 ---
 
 ## Is Anarchism a viable path to achieving Communism?
@@ -156,9 +159,15 @@ So I'd like to extend a warm welcome to my leftist friends (Leninists included) 
 
  _Means and Ends: The Anarchist Critique of Seizing State Power, Zoe Baker_
 
+[![YouTube video](https://img.youtube.com/vi/vsRyTWBj84E/hqdefault.jpg)](https://www.youtube.com/watch?v=vsRyTWBj84E)
+
  _The State is Counter-Revolutionary, Anark_
 
+[![YouTube video](https://img.youtube.com/vi/uTwxpTyGUOI/hqdefault.jpg)](https://www.youtube.com/watch?v=uTwxpTyGUOI)
+
  _State and Revolution by VI Lenin , Radical Reviewer_
+
+[![YouTube video](https://img.youtube.com/vi/zlzcO5bdBNo/hqdefault.jpg)](https://www.youtube.com/watch?v=zlzcO5bdBNo)
 
   * [The State and Revolution](https://theanarchistlibrary.org/library/iain-mckay-anarcho-the-state-and-revolution-theory-and-practice), Iain Mckay, 2018
 
@@ -193,6 +202,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/hierarchy-and-revolution?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 A follow on to this article was written:
+
+[
+
+## Is Leninist Hierarchy Justified?
+
+](https://peacefulrevolutionary.substack.com/p/justification-for-hierarchy-under)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+August 23, 2024
+
+[![Is Leninist Hierarchy Justified?](../images/hierarchy-and-revolution/dedd829d-319a-425e-bb69-a0cc3ee609ed_360x450.jpeg)](https://peacefulrevolutionary.substack.com/p/justification-for-hierarchy-under)
+
+In the previous article I tried to answer a question that was raised by a Leninist about the effectiveness of Anarchist revolution that stemmed from misconceptions Lenin had about Anarchism.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/justification-for-hierarchy-under)
 
 ### Hierarchy Series
 

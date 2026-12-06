@@ -2,12 +2,17 @@
 layout: post
 title: "What Is Liberalism?"
 subtitle: "What's In A Word video series #2"
-date: 2025-03-07
+date: "2025-03-07"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/what-is-liberalism"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7fbfd0c-54b1-44de-9819-c42a59a05e64_730x500.jpeg"
 ---
 
 _What’s In A Word is a monthly vidcast series on frequently misunderstood political and philosophical terms. Except when it is trying to be humorous it strives to be accurate and informative. The previous article in this series was on[Conservatism](https://peacefulrevolutionary.substack.com/p/what-is-conservatism)._
 
 Liberals. Love ‘em. Hate em. What are they anyway?
+
+[![YouTube video](https://img.youtube.com/vi/xC9qYdbHXpI/hqdefault.jpg)](https://www.youtube.com/watch?v=xC9qYdbHXpI)
 
 Once upon a time the word Liberal meant unprejudiced, generous, especially when it came to giving - it was synonymous with kindness and broadmindedness, but also sometimes had the negative connotation of being free from restraint or reckless or even licentious.
 
@@ -109,3 +114,21 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/what-is-liberalism?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 You may also find this article interesting:
+
+[
+
+## Liberals vs Leftists vs Conservatives
+
+](https://peacefulrevolutionary.substack.com/p/liberals-vs-leftists-vs-conservatives)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+January 3, 2025
+
+[![Liberals vs Leftists vs Conservatives](../images/what-is-liberalism/1d02be87-ee2e-4abc-ad67-5dde65bc976e_749x935.jpeg)](https://peacefulrevolutionary.substack.com/p/liberals-vs-leftists-vs-conservatives)
+
+What Does ‘Liberal’ Mean?
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/liberals-vs-leftists-vs-conservatives)

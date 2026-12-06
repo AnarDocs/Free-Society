@@ -2,7 +2,10 @@
 layout: post
 title: "Socialism – An Introduction"
 subtitle: "A look at the last century of Socialist thought and progress"
-date: 2023-08-19
+date: "2023-08-19"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/socialism-an-introduction"
+image: "https://substackcdn.com/image/fetch/$s_!EYjf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d4d33b2-1ec7-4fda-86e4-b689282d4052_1410x2250.jpeg"
 ---
 
 **Preface**

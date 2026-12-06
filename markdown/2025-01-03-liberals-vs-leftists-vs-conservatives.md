@@ -2,7 +2,10 @@
 layout: post
 title: "Liberals vs Leftists vs Conservatives"
 subtitle: "Why I Am Not A Liberal"
-date: 2025-01-03
+date: "2025-01-03"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/liberals-vs-leftists-vs-conservatives"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d02be87-ee2e-4abc-ad67-5dde65bc976e_749x935.jpeg"
 ---
 
 ## What Does ‘Liberal’ Mean?
@@ -224,6 +227,8 @@ The popular 60's folk singer Phil Och's summarised the problem many on the Left 
 > But I've grown older and wiser  
 > And that's why I'm turning you in  
 > So love me, love me, love me, I'm a liberal.
+
+[![YouTube video](https://img.youtube.com/vi/nsFutdmGKik/hqdefault.jpg)](https://www.youtube.com/watch?v=nsFutdmGKik)
 
 Subscribe
 

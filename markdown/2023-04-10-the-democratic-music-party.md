@@ -2,7 +2,10 @@
 layout: post
 title: "The Democratic Music Party"
 subtitle: "A Little Political Party Parable"
-date: 2023-04-10
+date: "2023-04-10"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-democratic-music-party"
+image: "https://substackcdn.com/image/fetch/$s_!58r5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd96149dc-4bb1-4091-a073-bd898b4fec88_1024x1024.png"
 ---
 
 We had quite a party. The best I could ever remember. Fun was had by all, and it was a night none of us would forget.

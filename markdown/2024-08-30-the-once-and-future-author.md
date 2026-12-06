@@ -2,7 +2,10 @@
 layout: post
 title: "The Once And Future Author"
 subtitle: "Working Class Publishing Prospects"
-date: 2024-08-30
+date: "2024-08-30"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-once-and-future-author"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/800f67d9-650e-43e7-b3e8-9518c012c1b7_896x1500.jpeg"
 ---
 
 It is rare that an article has made me as angry as the recent one I read in Writer’s magazine on why the literary community should be less picky about their festival sponsors. Which argued that because - although they may kill babies for profit (Nestle) or support the environmental destruction of the earth (Baillie Gifford) - such sponsors at least spent enough money trying to distract from their bad reputations to allow some poorer writers to financially benefit from the arrangement.1
@@ -156,6 +159,24 @@ Subscribe
  _Note: I didn't call this The Once And Future Writer (rather than Author) because there will always be writers who write for themselves, just for the fun of it, or never intend for their work to be widely read. In fact most authors start out this way, and most stay this way, but this article is about the role of publishers and the publishing process in selecting, promoting and producing books._
 
 Interested in how this might change? Read the sequel to this article:
+
+[
+
+## Writing In An Anarchist Utopia
+
+](https://peacefulrevolutionary.substack.com/p/writing-in-an-anarchist-utopia)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+September 6, 2024
+
+[![Writing In An Anarchist Utopia](../images/the-once-and-future-author/5e84216d-102d-4ace-afc7-1a63abb9cd97_1024x768.png)](https://peacefulrevolutionary.substack.com/p/writing-in-an-anarchist-utopia)
+
+In my previous article I looked at the current dystopian process of being an author under capitalism, which led me to wonder how different it could be without the need to make money, pay rent and bills, or to please or provide profit for our current corporate and state rulers.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/writing-in-an-anarchist-utopia)
 
 1
 

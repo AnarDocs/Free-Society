@@ -2,7 +2,10 @@
 layout: post
 title: "Building Tomorrow Today"
 subtitle: "How Communities Can Create Alternatives to Capitalism"
-date: 2025-10-03
+date: "2025-10-03"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/building-tomorrow-today"
+image: "https://substackcdn.com/image/fetch/$s_!23KR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4615e35e-88ab-4637-9d1f-cbc9873aae3a_600x589.jpeg"
 ---
 
 Across the British Isles and beyond, ordinary people are quietly building extraordinary alternatives to the world of bosses, rent, and wage labour. From worker cooperatives in the industrial North to [intentional communities](https://www.ic.org) in the Welsh hills, from radical social centres in major cities to transition towns in rural England, a network of communities is demonstrating that another way of organising society isn't just possible, it's already happening. Likewise inspiring American alternatives are showing a better way is possible, even in the midst of rising housing costs, precarious employment, and fraying social safety nets.

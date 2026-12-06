@@ -2,7 +2,10 @@
 layout: post
 title: "Liberation From Justice?"
 subtitle: "Learning About The Liberationists (Satire) - Part 7"
-date: 2025-12-19
+date: "2025-12-19"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/liberation-from-justice"
+image: "https://substackcdn.com/image/fetch/$s_!_EWQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97226016-f8ea-4862-bda7-6883ab2bf873_600x354.jpeg"
 ---
 
 _[Last time we learnt](https://peacefulrevolutionary.substack.com/p/liberation-from-illness) of our intrepid right-wing reporter’s visit to healthcare facilities, and this time we learn about how justice and defence function on the island. Note: those who read the previous articles will of course realise this is satire._
@@ -297,3 +300,21 @@ Like most of these ‘episodes’ this one has been shortened and about 2000 wor
 
 
  _You can read the next part of the story here:_
+
+[
+
+## Liberation From Nature?
+
+](https://peacefulrevolutionary.substack.com/p/liberation-from-nature)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+Jan 9
+
+[![Liberation From Nature?](../images/liberation-from-justice/56596d1d-9b1a-4477-a1d2-cd71335ba122_600x338.jpeg)](https://peacefulrevolutionary.substack.com/p/liberation-from-nature)
+
+Last time we learnt of our intrepid right-wing reporter’s visit to justice and defence facilities, and this time we learn about how the island manages environmental sustainability and agriculture. Note: those who read the previous articles will of course realise this is satire.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/liberation-from-nature)

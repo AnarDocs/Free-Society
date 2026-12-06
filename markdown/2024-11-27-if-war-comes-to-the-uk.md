@@ -2,7 +2,10 @@
 layout: post
 title: "If War Comes To The UK"
 subtitle: "A Guide For Preparing For A Possible War"
-date: 2024-11-27
+date: "2024-11-27"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/if-war-comes-to-the-uk"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7dc7fc1-050e-4d80-af20-85e1d1b5600d_604x773.png"
 ---
 
 _This is different from my usual political and social commentary, but I thought might be of interest to some here, even some not in the U.K._

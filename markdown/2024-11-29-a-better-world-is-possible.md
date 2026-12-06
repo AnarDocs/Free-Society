@@ -2,7 +2,10 @@
 layout: post
 title: "A Better World Is Possible"
 subtitle: "Does Human Nature Stop Us From Achieving It?"
-date: 2024-11-29
+date: "2024-11-29"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/a-better-world-is-possible"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ad5a95-2671-4eb5-ab9f-f24b2e342e8b_603x490.jpeg"
 ---
 
 Every country thinks it’s better at something, the Olympics and other international contests show countries trying to prove they are stronger, faster or more talented. Some countries are known for what they seem best at: Canada at Ice Hockey, Japan at Electronics, and Denmark at Furniture Design if Ikea is to be believed. Even if some of these are not always true, as the old joke goes:

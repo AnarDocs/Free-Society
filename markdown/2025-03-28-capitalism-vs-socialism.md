@@ -2,7 +2,10 @@
 layout: post
 title: "Capitalism vs Socialism"
 subtitle: "A Moral Question"
-date: 2025-03-28
+date: "2025-03-28"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/capitalism-vs-socialism"
+image: "https://substackcdn.com/image/fetch/$s_!OhyW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0e7420b-ac82-4061-a681-0915421b6b18_686x400.jpeg"
 ---
 
 ## The Question

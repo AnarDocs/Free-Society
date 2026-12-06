@@ -2,7 +2,10 @@
 layout: post
 title: "Justice Anarchist Style"
 subtitle: "How Would Anarchism Be Fair And Just?"
-date: 2025-08-02
+date: "2025-08-02"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/justice-anarchist-style"
+image: "https://substackcdn.com/image/fetch/$s_!W69t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffab561ac-0761-4ce7-a520-7e88153f8560_600x319.jpeg"
 ---
 
 The [first article](https://open.substack.com/pub/peacefulrevolutionary/p/justice-legal-vs-good) in this series examined why our current justice system fails so many people. But this naturally raises the question: what would anarchist justice actually look like? How would communities handle serious harm without police, courts, and prisons?

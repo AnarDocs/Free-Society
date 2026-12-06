@@ -2,7 +2,10 @@
 layout: post
 title: "Christianity Vs Capitalism"
 subtitle: "The Cult Of Capitalism - Part 2"
-date: 2024-12-07
+date: "2024-12-07"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/christianity-vs-capitalism"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed454cae-5a3c-48e8-8cbc-dd51ccc4fd06_532x600.jpeg"
 ---
 
 _Following on from[the previous article](https://peacefulrevolutionary.substack.com/p/how-capitalism-co-opted-christianity), this is the second article in the sub-series, The Cult Of Capitalism. A [full version is available](https://peacefulrevolutionary.substack.com/p/the-cult-of-capitalism) to paid subscribers, or on [my Medium blog](https://medium.com/free-thinker/the-cult-of-capitalism-36e737add061)._

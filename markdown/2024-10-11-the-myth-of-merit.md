@@ -2,7 +2,10 @@
 layout: post
 title: "The Myth Of Merit"
 subtitle: "Universal Basic Entitlement - Part 1.5"
-date: 2024-10-11
+date: "2024-10-11"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-myth-of-merit"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53146df3-dc40-4e1d-88c2-9e6771880688_800x779.jpeg"
 ---
 
 _After[my last article](https://peacefulrevolutionary.substack.com/p/the-moral-question) in this series on the moral imperative to care for others, I wrote [another articl](https://peacefulrevolutionary.substack.com/p/society-and-shoulds)e replying to objections someone raised to it. I had thought that would be enough to clarify the points I’d made, and hoped to skip straight to addressing how everyone’s needs should and could be met. But, in between I’ve received several responses in which people claim that the primary reason that most people suffer is due to their own bad choices. So I feel I need to address that fallacy more thoroughly first._

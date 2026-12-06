@@ -2,7 +2,10 @@
 layout: post
 title: "A Guide For Prospective Tea Monks"
 subtitle: "Inspired by Becky Chamber's Monk & Robot Series"
-date: 2024-01-06
+date: "2024-01-06"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/a-guide-for-prospective-tea-monks"
+image: "https://substackcdn.com/image/fetch/$s_!mqYZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb871ab81-f254-46c5-8c42-e054b7a0a6ad_300x480.jpeg"
 ---
 
 _On the 8th January of this year I met with the[Bristol Utopian Book Collective](https://justutopias.com/utopian-book-collective/), where we discussed ‘A Psalm For The Wild Built’ by Becky Chambers. It was the second time I'd read the book, and I got carried away with my thoughts and ended up writing a guide to the fictional role of a Tea Monk offering Tea Service freely to others, as the protagonist of her novella does. _
@@ -198,6 +201,24 @@ I suppose that if Tea Monkery took off then there would be a web site on which y
 
  _Continue On To[Part Two](https://peacefulrevolutionary.substack.com/p/a-guide-for-prospective-tea-monks-67b?r=25vj2b)_
 
+[
+
+## A Guide For Prospective Tea Monks - Part 2
+
+](https://peacefulrevolutionary.substack.com/p/a-guide-for-prospective-tea-monks-67b)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+January 6, 2024
+
+[![A Guide For Prospective Tea Monks - Part 2](../images/a-guide-for-prospective-tea-monks/d2080a5d-5045-40b3-9b9c-c636286d83a6_1200x700.jpeg)](https://peacefulrevolutionary.substack.com/p/a-guide-for-prospective-tea-monks-67b)
+
+Continuing on from Part 1
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/a-guide-for-prospective-tea-monks-67b)
+
 ![](../images/a-guide-for-prospective-tea-monks/5836e848-6645-4c04-a52c-432ef105046d_619x348.jpeg)
 
 Subscribe
@@ -205,6 +226,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/a-guide-for-prospective-tea-monks?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 If you liked this you might also like an excerpt from the book:
+
+[
+
+## Digital Pebbles
+
+](https://peacefulrevolutionary.substack.com/p/pebs)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+May 14, 2023
+
+[![Digital Pebbles](../images/a-guide-for-prospective-tea-monks/cb150705-54c7-4ea5-ad04-4c333e9dd839_1024x872.png)](https://peacefulrevolutionary.substack.com/p/pebs)
+
+Becky Chambers’ Monk And Robot series describes a symbolic system of representing value and showing appreciation that could take the place of currency called “pebs” (digital pebbles). It addresses its arbitrary corrupting nature, while also using it as a way of identifying those in need of support.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/pebs)
 
 1
 

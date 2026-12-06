@@ -2,7 +2,10 @@
 layout: post
 title: "Writing In An Anarchist Utopia"
 subtitle: "What would it be like to be able to write without worrying about paying the bills?"
-date: 2024-09-06
+date: "2024-09-06"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/writing-in-an-anarchist-utopia"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e84216d-102d-4ace-afc7-1a63abb9cd97_1024x768.png"
 ---
 
 In [my previous article](https://peacefulrevolutionary.substack.com/p/the-once-and-future-author) I looked at the current dystopian process of being an author under capitalism, which led me to wonder how different it could be without the need to make money, pay rent and bills, or to please or provide profit for our current corporate and state rulers.
@@ -78,6 +81,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/writing-in-an-anarchist-utopia?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
  _See Antillia’s Utopia for an idea of how a whole society might be structured around these principles:_
+
+[
+
+## Antillia's Utopia
+
+](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+April 15, 2024
+
+[![Antillia's Utopia](../images/writing-in-an-anarchist-utopia/0758c346-43c8-4f2b-8b36-6b3619ea394a_486x486.jpeg)](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
+
+Ursula K. Le Guin's novel, The Dispossessed, imagines a possible Anarchist Utopia on the alien moon of Anarres. Following the story of Shevek, a scientist who has discovered a new method of interstellar communication. He brings technology and trouble with him on his visit to the capitalist planet of Urras, the place where his Anarchist philosophy (as ta…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
 
 1
 

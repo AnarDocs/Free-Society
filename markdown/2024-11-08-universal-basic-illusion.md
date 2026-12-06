@@ -2,7 +2,10 @@
 layout: post
 title: "Universal Basic Illusion"
 subtitle: "Why UBI Isn't Enough"
-date: 2024-11-08
+date: "2024-11-08"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/universal-basic-illusion"
+image: "https://substackcdn.com/image/fetch/$s_!WlRD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F192049fd-a87c-4b7b-b8cd-e2b7325d86f3_473x381.png"
 ---
 
 ## Universal Basic Income

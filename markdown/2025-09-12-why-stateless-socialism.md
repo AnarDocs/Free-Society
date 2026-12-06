@@ -2,7 +2,10 @@
 layout: post
 title: "Why Stateless Socialism?"
 subtitle: "Why People Choose Freedom Over Being Ruled"
-date: 2025-09-12
+date: "2025-09-12"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/why-stateless-socialism"
+image: "https://substackcdn.com/image/fetch/$s_!3ik6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8471f8fa-cd97-4b24-830d-00f43549ea76_584x400.jpeg"
 ---
 
 ## Choosing Statelessness

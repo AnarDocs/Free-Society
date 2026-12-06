@@ -2,7 +2,10 @@
 layout: post
 title: "Andor's Political Inspiration"
 subtitle: "Andor The Anarchist - Part 2 - Karis Nemik's Ideals"
-date: 2024-05-13
+date: "2024-05-13"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/andors-political-inspiration"
+image: "https://substackcdn.com/image/fetch/$s_!ENfi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8fd6c42-116b-48f6-8ece-cb6e660de7d5_1140x570.png"
 ---
 
 In [the last article](https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins), we explored how Star Wars was originally inspired by the pro-Communist Viet-Cong’s fight against the Capitalist American Empire, and how its prequel Rogue One, featured a major Anarchist character, Cassian Jeron Andor.1
@@ -145,6 +148,24 @@ Cassian does keep his nerve, and despite reservations, the rebels proceed, drive
 These episodes featuring Nemik were written by Dan Gilroy, brother of Tony Gilroy. Dan Gilroy also wrote the Academy award nominated screenplay for Nightcrawler, which could be considered a cautionary tale about the risks posed by capitalism, especially where the media and truth are concerned.
 
 In [the next article](https://peacefulrevolutionary.substack.com/p/nemiks-anarchist-manifesto), we'll witness the culmination of Nemik's beliefs and their impact on Cassian's journey. Through Nemik's words and actions, we'll gain further insight into the enduring struggle for freedom in the face of tyranny.
+
+[
+
+## Nemik's Anarchist Manifesto
+
+](https://peacefulrevolutionary.substack.com/p/nemiks-anarchist-manifesto)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+May 17, 2024
+
+[![Nemik's Anarchist Manifesto](../images/andors-political-inspiration/ad756169-8cf0-44d7-b408-d88da01c6ce7_1284x856.png)](https://peacefulrevolutionary.substack.com/p/nemiks-anarchist-manifesto)
+
+You may wish to read the first article & the second article in this series if you have not already.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/nemiks-anarchist-manifesto)
 
 [Share](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 

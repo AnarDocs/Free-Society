@@ -2,7 +2,10 @@
 layout: post
 title: "Fighting Fascism The Hard Way"
 subtitle: "Defeating fascism when peaceful means have been exhausted"
-date: 2025-10-12
+date: "2025-10-12"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/fighting-fascism-the-hard-way"
+image: "https://substackcdn.com/image/fetch/$s_!q4pE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ae560ae-97f9-46dc-b4e2-08ac9fe60c71_400x530.jpeg"
 ---
 
 _This is the last in the anti-fascism series -[How Not To Nazi](https://peacefulrevolutionary.substack.com/p/how-not-to-nazi) & [Defeating Fascism The Easy Way](https://peacefulrevolutionary.substack.com/p/defeating-fascism-the-easy-way)._

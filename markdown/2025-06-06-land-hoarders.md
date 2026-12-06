@@ -2,7 +2,10 @@
 layout: post
 title: "Land Hoarders"
 subtitle: "Are Landlords Stealing Property From The Poor?"
-date: 2025-06-06
+date: "2025-06-06"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/land-hoarders"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6407315-b6ee-4ee1-a43f-f199987054ee_400x400.jpeg"
 ---
 
 > ‘As soon as the land of any country has all become private property, the landlords, like all other men, love to reap where they never sowed, and demand a rent even for its natural produce.’ - _Adam Smith, The Wealth Of Nations._

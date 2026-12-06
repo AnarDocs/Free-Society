@@ -2,10 +2,15 @@
 layout: post
 title: "The Right-Wing Myth Of The Pencil"
 subtitle: "Are Pencils Inherently Capitalist?"
-date: 2023-03-09
+date: "2023-03-09"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-right-wing-myth-of-the-pencil"
+image: "https://substackcdn.com/image/fetch/$s_!pOXQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffffc3859-b359-423a-aa65-45d49fbbf712_2048x2048.png"
 ---
 
-![](../images/the-right-wing-myth-of-the-pencil/0c8fdd8f-c78a-4ee0-bcfe-4f4f45c71e4a_832x38.png)The offending article — Is this a Capitalist or Socialist pencil?
+![](../images/the-right-wing-myth-of-the-pencil/0c8fdd8f-c78a-4ee0-bcfe-4f4f45c71e4a_832x38.png)
+
+The offending article — Is this a Capitalist or Socialist pencil?
 
 You may have heard the story of how NASA spent millions developing a pen that would write at any angle in the weightlessness of space, or that the Russians saved the money and just used pencils instead.
 

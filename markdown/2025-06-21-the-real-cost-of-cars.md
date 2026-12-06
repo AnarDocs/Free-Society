@@ -2,7 +2,10 @@
 layout: post
 title: "The Real Cost Of Cars"
 subtitle: "How Would Aliens & Anti-Capitalists Solve The Problem?"
-date: 2025-06-21
+date: "2025-06-21"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-real-cost-of-cars"
+image: "https://substackcdn.com/image/fetch/$s_!uYd7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F28b9675d-2b0e-4ac2-89c2-b1f1798e9e46_875x600.jpeg"
 ---
 
 ## What Aliens Think Of Us Using Cars

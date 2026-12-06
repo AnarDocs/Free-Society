@@ -2,7 +2,10 @@
 layout: post
 title: "Justice - Legal vs Good"
 subtitle: "Our Current System & Its Challenges"
-date: 2025-08-01
+date: "2025-08-01"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/justice-legal-vs-good"
+image: "https://substackcdn.com/image/fetch/$s_!nxzF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb393e6b2-8be0-4fe0-bd8f-11a87d5ba2ca_640x324.jpeg"
 ---
 
 Occasionally I find myself in a back-and-forth discussion on some short messaging social media site about some concept in which sincere questions aren’t well served by short responses.
@@ -293,3 +296,21 @@ So as far as I'm concerned 96-99% are not getting justice. Most women (and some 
 Subscribe
 
 [Share](https://peacefulrevolutionary.substack.com/p/justice-legal-vs-good?utm_source=substack&utm_medium=email&utm_content=share&action=share)
+
+[
+
+## Justice Anarchist Style
+
+](https://peacefulrevolutionary.substack.com/p/justice-anarchist-style)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+August 2, 2025
+
+[![Justice Anarchist Style](../images/justice-legal-vs-good/fab561ac-0761-4ce7-a520-7e88153f8560_600x319.jpeg)](https://peacefulrevolutionary.substack.com/p/justice-anarchist-style)
+
+The first article in this series examined why our current justice system fails so many people. But this naturally raises the question: what would anarchist justice actually look like? How would communities handle serious harm without police, courts, and prisons?
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/justice-anarchist-style)

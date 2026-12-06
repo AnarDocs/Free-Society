@@ -2,7 +2,10 @@
 layout: post
 title: "Radical Star Wars Conclusions"
 subtitle: "Andor The Anarchist - Part 6 - Saw Gerrera & Luthen Rael"
-date: 2024-06-07
+date: "2024-06-07"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/radical-star-wars-conclusions"
+image: "https://substackcdn.com/image/fetch/$s_!Xz9r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96705a5f-8409-4d4a-b637-8a68ad3fb3b5_564x696.jpeg"
 ---
 
 _You may wish to read[the first](https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins), [second](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration), [third](https://peacefulrevolutionary.substack.com/p/nemiks-anarchist-manifesto), [fourth](https://peacefulrevolutionary.substack.com/p/the-origins-of-nemiks-manifesto) and [fifth article](https://peacefulrevolutionary.substack.com/p/saw-gerrera) in this series if you have not already._
@@ -38,6 +41,8 @@ The question of what and who and how you become when you go to such lengths is o
 In episode 10 of Andor, Luthen meets with his informant, who expresses his fear and disillusionment with the dangerous double life he is leading. He wants to leave his position as a spy, but Luthen insists that he stay because of the critical intelligence he provides to the Rebellion, revealing the personal sacrifices he has made for the cause:
 
 > ‘Calm. Kindness. Kinship. Love. I’ve given up all chance at inner peace. I’ve made my mind a sunless space. I share my dreams with ghosts. I wake up every day to an equation I wrote 15 years ago from which there’s only one conclusion, I’m damned for what I do. My anger, my ego, my unwillingness to yield, my eagerness to fight, they’ve set me on a path from which there is no escape. I yearned to be a saviour against injustice without contemplating the cost and by the time I looked down there was no longer any ground beneath my feet. What is my sacrifice? I’m condemned to use the tools of my enemy to defeat them. I burn my decency for someone else’s future. I burn my life to make a sunrise that I know I’ll never see. And the ego that started this fight will never have a mirror or an audience or the light of gratitude.’4
+
+[![YouTube video](https://img.youtube.com/vi/-3RCme2zZRY/hqdefault.jpg)](https://www.youtube.com/watch?v=-3RCme2zZRY)
 
 Was Luthen so different from Gerrera? He made decisions that included sending thirty innocent men to their deaths to maintain the secrecy of one Imperial spy, perhaps calculating that it would allow more lives to be saved later, but coming at a great cost for a possible outcome that might not happen. However, Luthen seems to maintain a better standing with the other rebel leaders, perhaps because he has a respectable side, and he doesn’t get his own hands as dirty. Although his actions and their consequences could be just as risky to himself and others. In answer to this, the showrunner, Tony Gilroy, gives us the insight that:
 
@@ -109,17 +114,31 @@ We don’t know what part Gerrera may play in Andor, Season 2, but Forest Whitak
 
 > There’s already so much politics in the show to begin with, and we’re trying to tell an adventure story, really. So adding strong alien characters means that all of a sudden, there’s a whole bunch of new issues that we have to deal with that I don’t really understand that well or I just couldn’t think of a way to bake them into what we’re doing. You’ll see more as we go along, … There is a more human-centric side of the story and the politics of it. There’s certainly no aliens working for the Empire, so that kind of tips it one way, automatically.11
 
-  * Have I missed anything relevant out over this article series? Anything you would have liked to have seen expanded upon?
+## Join The Rebellion!
 
+What makes Andor remarkable, and what separates it from most political art, is that it refuses to let hope be passive. Nemik doesn’t just dream of freedom; he writes it down and hands it to someone else to carry. Andor doesn’t just feel the injustice, he acts on it, imperfectly and at great cost. Gerrera burns himself up with it, too extreme for most of his allies, yet without his ferocity and his mentorship of Jyn Erso the Death Star plans may never have been found. Mon Mothma works within the system she despises, funding rebellion through careful deception while maintaining the respectable face the Alliance needs. Luthen sacrifices his own decency piece by piece, making impossible choices in the dark so others never have to know the cost. Even his terrified informant, ground down by the double life Luthen insists he keep living, contributes intelligence that saves the rebellion he never quite believed in. None of them alone could have brought the Empire down. All of them together, without ever fully trusting or understanding each other, did. The show insists that change is not only necessary but possible, that empires which seem permanent and invincible are held together by effort and fear rather than any natural law. But possibility is not enough on its own. We are living in a time when that lesson feels urgent in ways that go well beyond science fiction. The structures of power around us are no more natural or inevitable than the Empire’s. They too require our compliance to function. Withdrawing that compliance, in whatever form you are able, is where it begins.
 
-
-  * Would you want to see a similar series about Anarchy / Communism in Star Trek   
-(Original Series / Next Generation / Strange New Worlds)?
-
-
-
+This is true here as well, in the world we actually inhabit. Every mutual aid network, every housing co-op, every workplace where people refuse to simply comply and be thankful: these are the small acts of insurrection that push the lines forward. They are not all dramatic. They don’t all feel like rebellion in the moment. But Andor shows us that the rebellion was never just the people with the blasters and the manifestos. It was the dockworker who looked the other way, and the informant who stayed at his post one day longer than he wanted to. Small choices, made by ordinary people in ordinary circumstances, are what break empires. You don’t need a manifesto. You need, as Nemik said, to try. The empire of hierarchy, of enclosure, of extraction requires constant effort to maintain. It breaks. It leaks. Authority is brittle here as well. The question Andor keeps asking, what are you willing to give, what will it cost you, what will it make you, is not a fictional one. It faces anyone who decides that passive survival under a system that harms people is no longer enough. Whatever draws you to this story, there’s something in it worth carrying out of the cinema and into the street. The frontier of the rebellion is everywhere. That includes wherever you happen to be standing.
 
  _I also wrote a relevant article on the Last Of Us TV show:_
+
+[
+
+## The Last Of Us' Utopian Town Of Jackson
+
+](https://peacefulrevolutionary.substack.com/p/the-last-of-us-town-of-jackson)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+February 23, 2023
+
+[![The Last Of Us' Utopian Town Of Jackson](https://substackcdn.com/image/youtube/w_728,c_limit/kQzVOIMW7WU)](https://peacefulrevolutionary.substack.com/p/the-last-of-us-town-of-jackson)
+
+The Last Of Us, the popular video game and now television series, has never shied away from cultural and even political issues. As a game some right-wing players criticised its representation of gay relationships, just as some watchers of the television show did with its touching third episode. Its creators have not been afraid to challenge the legitima…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/the-last-of-us-town-of-jackson)
 
 Subscribe
 

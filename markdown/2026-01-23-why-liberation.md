@@ -2,7 +2,10 @@
 layout: post
 title: "Why Liberation?"
 subtitle: "Learning About The Liberationists (Satire) - Final Chapter"
-date: 2026-01-23
+date: "2026-01-23"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/why-liberation"
+image: "https://substackcdn.com/image/fetch/$s_!fre6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59570bfd-eb6e-42c2-b8cd-25ec1a67469f_600x356.jpeg"
 ---
 
 # Why Liberation

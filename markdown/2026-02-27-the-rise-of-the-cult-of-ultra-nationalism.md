@@ -2,7 +2,10 @@
 layout: post
 title: "The Rise of The Cult of Ultra-Nationalism"
 subtitle: "When Countries Become Cults"
-date: 2026-02-27
+date: "2026-02-27"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-rise-of-the-cult-of-ultra-nationalism"
+image: "https://substackcdn.com/image/fetch/$s_!J7a9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75f79e64-9e7d-4d80-ab9c-f4f70c4ee844_600x300.jpeg"
 ---
 
 Have you ever noticed how some people will defend their country’s actions no matter what evidence you show them its evils? How they’ll excuse behaviour from their political leader that they’d never tolerate from a partner or friend? How questioning the system gets you labelled a traitor, whilst blind loyalty gets you called a patriot You’re not seeing tribalism. You’re watching a cult in action.

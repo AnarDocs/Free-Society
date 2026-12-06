@@ -2,7 +2,10 @@
 layout: post
 title: "A Better Future"
 subtitle: "Dreams And Possibilities"
-date: 2024-07-19
+date: "2024-07-19"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/a-better-future"
+image: "https://substackcdn.com/image/fetch/$s_!UxIC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf399532-1f3b-44d4-ae5d-fb13703cdadc_1024x768.jpeg"
 ---
 
 Sometimes I try to imagine the future. What might it be like? When I was a kid I hoped for portable devices you could speak to anyone with, an international network of information you could tap into to find anything out, and cars that could drive themselves. Crazy ideas that were unlikely to ever come true!
@@ -26,6 +29,24 @@ There are two ways for this dream to come true: co-operation or collapse. Whethe
 * * *
 
 Here is one of my articles detailing what such a future might look like -
+
+[
+
+## Antillia's Utopia
+
+](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+April 15, 2024
+
+[![Antillia's Utopia](../images/a-better-future/0758c346-43c8-4f2b-8b36-6b3619ea394a_486x486.jpeg)](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
+
+Ursula K. Le Guin's novel, The Dispossessed, imagines a possible Anarchist Utopia on the alien moon of Anarres. Following the story of Shevek, a scientist who has discovered a new method of interstellar communication. He brings technology and trouble with him on his visit to the capitalist planet of Urras, the place where his Anarchist philosophy (as ta…
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/antillias-utopia)
 
 Subscribe
 

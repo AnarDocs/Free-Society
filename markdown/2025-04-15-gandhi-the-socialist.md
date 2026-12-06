@@ -2,7 +2,10 @@
 layout: post
 title: "Gandhi The Socialist"
 subtitle: "Notable Socialists #13"
-date: 2025-04-15
+date: "2025-04-15"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/gandhi-the-socialist"
+image: "https://substackcdn.com/image/fetch/$s_!y5qj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F671e7181-7ce3-471e-8bd3-f1e25a393d78_403x400.png"
 ---
 
 ## **Mohandas Gandhi**

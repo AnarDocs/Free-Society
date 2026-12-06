@@ -2,7 +2,10 @@
 layout: post
 title: "Martin Luther King Jr. The Socialist"
 subtitle: "Notable Socialists #12"
-date: 2025-04-22
+date: "2025-04-22"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/martin-luther-king-jr-the-socialist"
+image: "https://substack-post-media.s3.amazonaws.com/public/images/ba1a632f-9203-4e20-ba95-e04a11ffe96f_267x400.png"
 ---
 
 ## **Martin Luther King**

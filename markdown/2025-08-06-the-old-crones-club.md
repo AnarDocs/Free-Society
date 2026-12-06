@@ -2,7 +2,10 @@
 layout: post
 title: "The Old Crones Club"
 subtitle: "Witch Hunting & Female Solidarity In Fiction & History"
-date: 2025-08-06
+date: "2025-08-06"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-old-crones-club"
+image: "https://substackcdn.com/image/fetch/$s_!U9tQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2869fc32-ee3a-4ffa-ba5f-ea7f277518f3_375x600.jpeg"
 ---
 
 ## The Stories We Were Mistold

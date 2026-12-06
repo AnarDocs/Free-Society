@@ -2,7 +2,10 @@
 layout: post
 title: "I, Pencil: The True Story"
 subtitle: "Revealing The Real Costs & Possibilities"
-date: 2025-01-17
+date: "2025-01-17"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/i-pencil-the-true-story"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21c567bf-991e-4c31-a436-dc6fe6c717ed_414x600.jpeg"
 ---
 
 ### Old Pencil Propaganda

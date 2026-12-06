@@ -2,7 +2,10 @@
 layout: post
 title: "Property Problems"
 subtitle: "Property Creates the Problems It Claims to Solve - A Response to ‘Property is Liberty’"
-date: 2026-01-27
+date: "2026-01-27"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/property-problems"
+image: "https://substackcdn.com/image/fetch/$s_!IfZf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff31800cb-2c02-423b-b20a-f6867d99c5b4_836x344.jpeg"
 ---
 
 **Is property the solution to scarcity, or its cause?  

@@ -2,7 +2,10 @@
 layout: post
 title: "Defeating Fascism The Easy Way"
 subtitle: "Fighting fascism when peaceful means may still be a possibility"
-date: 2025-09-26
+date: "2025-09-26"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/defeating-fascism-the-easy-way"
+image: "https://substackcdn.com/image/fetch/$s_!-Jsy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F90eba9dc-3dd9-4a15-afeb-a2e5cb0a96f6_758x400.jpeg"
 ---
 
 _Note: In line with[the previous article](https://peacefulrevolutionary.substack.com/p/how-not-to-nazi) I’m going to be using the term fascism broadly to refer to any ultra-authoritarian and ultra-nationalist state system throughout this article, and will leave it to the reader to judge which particular situations this may apply to in our world today._
@@ -119,6 +122,8 @@ Many people are selective when it comes to the subject of violence and defence -
 
 This is why some argue that: Anything that relies on appealing to the better natures of fascists presumes that they have any potential sympathy toward the grievances or suffering of those who don’t share their views to begin with, and is often likely to fail. Whereas **‘violence’ is a language fascists always understand** , hence why even examples of non-violence success are often really examples of a dual approach in which some confront power non-violently up front in the day, while others are prepared to use sabotage, property damage, and armed defence at night.
 
+[![YouTube video](https://img.youtube.com/vi/VLbWnJGlyMU/hqdefault.jpg)](https://www.youtube.com/watch?v=VLbWnJGlyMU)
+
 ### Doing Nothing
 
 Faced with these difficult choices between violent and non-violent resistance, some people choose what appears to be the easiest path of all: Doing nothing.
@@ -138,6 +143,8 @@ This dilemma - the choice between cowardice and courage in the face of tyranny i
 When the person he admires most is killed for raising his voice, Albert has everything to gain by staying silent, including perhaps the companionship of the woman he secretly loves, but he refuses to keep quiet when put on the stand, ultimately going to his death because of it, yet earning the respect of that woman and his students in finding his bravery at last.
 
  _(The woman he loves is played by Maureen O’Hara, who had been his Esmeralda when he was Quasimodo in the The Hunchback of Notre Dame (1939) just a few years earlier. Where once the hunchbacked bell-ringer could only worship his beloved from afar, now the timid schoolmaster finds his voice and his courage through love of her and his friends and students.)_
+
+[![YouTube video](https://img.youtube.com/vi/qLJJXtRwrV4/hqdefault.jpg)](https://www.youtube.com/watch?v=qLJJXtRwrV4)
 
 Albert’s fictional transformation from cowardice to courage mirrors the real-life choices that confronted ordinary people under fascism - choices that many came to regret. It is particularly poignant when compared to the regrets many real academics had for not standing up against fascism when it was still within their power to do so.
 

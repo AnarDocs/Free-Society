@@ -2,12 +2,17 @@
 layout: post
 title: "V For Poetry"
 subtitle: "V for Valerie"
-date: 2023-04-03
+date: "2023-04-03"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/v-for-poetry"
+image: "https://substackcdn.com/image/youtube/w_728,c_limit/fAHQwL2ODuU"
 ---
 
 A few weeks ago I wrote a triptych of poems from the points of view of three characters from V for Vendetta1 who spent time in a jail cell, and about how they learnt something there and passed that message on to us.
 
 The first of these is based on Valerie Page2, once an actress and then an inmate at “Larkhill Resettlement Camp.” To V she was the woman in room 4 (IV) who gave him hope, to Evey she was the woman who gave her strength, and to me – when I read it as a young man – she was someone who spoke without shame when I myself was full of insecurities, although her inspiration took a while to come to fruition in my own life.
+
+[![YouTube video](https://img.youtube.com/vi/fAHQwL2ODuU/hqdefault.jpg)](https://www.youtube.com/watch?v=fAHQwL2ODuU)
 
 Even in her darkest moment she held on to “An inch. It’s small and it’s fragile and it’s the only thing in the world worth having. We must never lose it, or sell it, or give it away. We must never let them take it from us.”
 
@@ -112,6 +117,24 @@ Subscribe
 [Share](https://peacefulrevolutionary.substack.com/p/v-for-poetry?utm_source=substack&utm_medium=email&utm_content=share&action=share)
 
 An excerpt from the graphic novel:
+
+[
+
+## V Speaks To Madam Justice On Anarchy
+
+](https://peacefulrevolutionary.substack.com/p/v-speaks-to-madam-justice-on-anarchy)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+February 12, 2024
+
+[![V Speaks To Madam Justice On Anarchy](../images/v-for-poetry/ebf4e314-998d-4aaf-9f6e-d9f410372666_1024x997.jpeg)](https://peacefulrevolutionary.substack.com/p/v-speaks-to-madam-justice-on-anarchy)
+
+Although I believe the film adaptation of V For Vendetta was sincere, it lacked some of the explicit references to V’s political philosophy, including his conversation with Madam Justice, who sits atop the Old Bailey criminal court.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/v-speaks-to-madam-justice-on-anarchy)
 
 1
 

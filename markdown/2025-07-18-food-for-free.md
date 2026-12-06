@@ -2,7 +2,10 @@
 layout: post
 title: "Food For Free"
 subtitle: "Freedom from starvation enables freedom to do everything else"
-date: 2025-07-18
+date: "2025-07-18"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/food-for-free"
+image: "https://substackcdn.com/image/fetch/$s_!EBDI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fceef5870-d32e-4ec8-a1a0-4530b27fa43e_771x503.jpeg"
 ---
 
 _When I recently brought up[ the idea that food should be free](https://peacefulrevolutionary.substack.com/p/the-necessities-of-life-as-rights), I found myself often clarifying and defending the idea in the comments sections, responding to objections and requests for more detail that never made it into the original articles. So I thought I'd now address some of the points I felt I didn't express clearly enough originally, in the hope that — even if people still disagree — the arguments I'm making will be clearer and less subject to misunderstanding._

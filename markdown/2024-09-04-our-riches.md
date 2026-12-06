@@ -2,7 +2,10 @@
 layout: post
 title: "Our Riches"
 subtitle: "From Peter Kropotkin's Conquest Of Bread"
-date: 2024-09-04
+date: "2024-09-04"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/our-riches"
+image: "https://substackcdn.com/image/fetch/$s_!Akjq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F08853ee8-76d9-434f-a0c4-7a2983ae807b_2000x1008.jpeg"
 ---
 
 _There is perhaps no book more influential in the history of Anarchism than Kropotkin’s 1892 ‘The Conquest Of Bread’. It inspired revolutionaries and revolutions across the world and continues to do so. Although some find its language and references a little dated, if we were to attempt to modernise the language I fear it would lose too much of its beauty. So I have added some summaries, questions and footnotes of my own to add additional explanation if needed to the first chapter below:_

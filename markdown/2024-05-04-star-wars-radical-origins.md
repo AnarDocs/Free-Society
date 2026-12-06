@@ -2,7 +2,10 @@
 layout: post
 title: "Star Wars Radical Origins"
 subtitle: "Andor The Anarchist - Part 1"
-date: 2024-05-04
+date: "2024-05-04"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/star-wars-radical-origins"
+image: "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfd457f0-f0fc-4040-9359-4245d3520078_1296x730.jpeg"
 ---
 
 Other articles in this series:  
@@ -77,6 +80,24 @@ Cassian Andor is played by Diego Luna in both the film and television series, an
 But how does a smuggler become an Anarchist? What influenced him to go from avoiding conflict to confronting and facing it? Was there anything in particular that inspired his beliefs and actions? This question is answered — at least in part — through the influence of a young freedom fighter by the name of Karis Nemik.
 
  _In[the next article](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration) I will look into Karis Nemik's influence on Andor and why (I believe) he taught an Anarchist view of politics and revolution, and later who his character may have been inspired by._
+
+[
+
+## Andor's Political Inspiration
+
+](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration)
+
+[The Peaceful Revolutionary](https://substack.com/profile/130801475-the-peaceful-revolutionary)
+
+·
+
+May 13, 2024
+
+[![Andor's Political Inspiration](../images/star-wars-radical-origins/c8fd6c42-116b-48f6-8ece-cb6e660de7d5_1140x570.png)](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration)
+
+In the last article, we explored how Star Wars was originally inspired by the pro-Communist Viet-Cong’s fight against the Capitalist American Empire, and how its prequel Rogue One, featured a major Anarchist character, Cassian Jeron Andor.
+
+[Read full story](https://peacefulrevolutionary.substack.com/p/andors-political-inspiration)
 
 Subscribe
 

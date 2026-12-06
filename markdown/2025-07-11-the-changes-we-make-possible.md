@@ -2,7 +2,10 @@
 layout: post
 title: "The Changes We Make Possible"
 subtitle: "What we refuse to compromise on shapes what becomes possible"
-date: 2025-07-11
+date: "2025-07-11"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-changes-we-make-possible"
+image: "https://substackcdn.com/image/fetch/$s_!5DnK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d23b59c-8bdc-4822-8d83-fe63dd8581b7_640x649.jpeg"
 ---
 
 Should a child's access to food depend on their parents’ ability to pay for it? Should someone die from a treatable illness because they can't afford medicine? Should families sleep rough whilst houses stand empty as investments? These aren't abstract philosophical questions, they describe daily reality for millions of people living amidst abundance. I've been debating this subject for a few weeks now, and hope to answer these questions by trying cut through the economic complexities to address the moral stakes and human possibilities at the heart of these choices.

@@ -2,7 +2,10 @@
 layout: post
 title: "The Necessities of Life as Rights"
 subtitle: "An Opening Debate Argument"
-date: 2025-06-27
+date: "2025-06-27"
+author: "The Peaceful Revolutionary"
+source_url: "https://peacefulrevolutionary.substack.com/p/the-necessities-of-life-as-rights"
+image: "https://substackcdn.com/image/fetch/$s_!pO8D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97e71e31-6f9a-4ad0-97b0-c1dca74d8dcd_979x775.jpeg"
 ---
 
 ## The Fundamental Question
