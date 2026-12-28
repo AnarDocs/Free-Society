@@ -1,0 +1,9 @@
+title: Free Society
+description: Markdown backup of the Free Society blog by The Peaceful Revolutionary
+theme: minima
+markdown: kramdown
+# Articles live in markdown/ and are published as normal pages
+include:
+  - markdown
+exclude:
+  - README.md
