@@ -8,7 +8,7 @@ A backup of the [Free Society](https://peacefulrevolutionary.substack.com/) blog
 - [Zines of the article series](https://anardocs.github.io/AnarDistro/) to read or print
 - [Source on GitHub](https://github.com/AnarDocs/Free-Society)
 
-{% assign articles = site.pages | where_exp: "p", "p.path contains 'markdown/'" | sort: "date" | reverse %}
+{% assign articles = site.pages | where_exp: "p", "p.path contains 'markdown/'" | sort: "path" | reverse %}
 
 ## All articles ({{ articles | size }})
 
