@@ -7,3 +7,5 @@ include:
   - markdown
 exclude:
   - README.md
+header_pages:
+  - index.md
